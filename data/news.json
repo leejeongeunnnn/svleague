@@ -1,31 +1,6 @@
 {
  "items": [
   {
-   "title": "東レアローズ静岡 vs. 広島サンダーズ(11/28) 男子 第6節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45MV8zMVNyeEM2eUgydFNkeElZa0tPVzc2Umt3NWF1ZHhpTlIyVWUyOThmX3ljUThxYXlmYUFjWGhTOWNwclk1TDNYVTRUQkdoS0Qyc21XUTBhQnlGc3dHMFp2V2lSSWNJRWFqRGFTOUtiUQ?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "11/29 02:23",
-   "ts": 1795886584.0,
-   "teams": [
-    "도레이",
-    "히로시마"
-   ],
-   "title_kr": "도레이 vs. 히로시마 (11/28) 남자 제6절【다이도생명SV리그 2026-27】"
-  },
-  {
-   "title": "ヴォレアス北海道 vs. 大阪ブルテオン(11/28) 男子 第6節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTERIOFpVcWZ2MHROUnc5MzBPWUMxbXZBZ2dxRmNQYTZIb29yRHNkZjZ1YTdBX3AwS1lmdXA3a0p1dHN4ZnFoWlZxc3hfLXpPMkpHRUxRdEF0Y1AxdkxkSFdReDdOaU81NkNMNGx2ZlpPZw?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "11/29 02:23",
-   "ts": 1795886582.0,
-   "teams": [
-    "보레아스",
-    "오사카B"
-   ]
-  },
-  {
    "title": "【バレー】ヴォレアスが大阪Bに公式戦初勝利。WD名古屋が10勝目。東レ静岡とF鹿児島が連敗を止める SV男子",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ESXo2SnotenNYNldnUW1WbXA0cC1KcHQ1LTdwRlZGMnRWdHRNMjBKcFROUHVwWHoxd044OGR1dDBwZ2poOW91dWNhN3JVQlNFRzRucEhPRm5BWXo4YlRyWmUzSVctd19jakVmY0dYc21vcG8yQ3k3bWZfeERQNUE?oc=5",
    "source": "Yahoo!ニュース",
@@ -43,7 +18,7 @@
   },
   {
    "title": "ＳＶリーグ男子・フラーゴラッド鹿児島、9戦ぶり白星 信州松本に3－1 理想の形、サーブから流れ",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QM0RkakV6R19aYWtkNUVQOFlNa3NtaDloOUlBbFNhWkJEM3NvS1ZYWUcwblFyM09wbTkzX2E1NFhsOUViM2pmOTViUEJVbUhzZmxVaThQeTdsTkViQkEyUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mdkJkaEhxbmljS3pMYzVQV1czem5NNHg1ZjJNUkpyenNUZlFhZDFweUVHc1ZYUGVpa3NpUzVXdVpOYmVHNEpEcjN5dWNQUncwSndpc0pENA?oc=5",
    "source": "南日本新聞",
    "lang": "ja",
    "time": "11/28 23:43",
@@ -52,6 +27,32 @@
     "가고시마"
    ],
    "title_kr": "SV리그 남자 · 가고시마 , 9 싸움 백성 신슈 마츠모토에 3-1 이상의 형태, 서브로부터 흐름"
+  },
+  {
+   "title": "【ハイライト】大同生命SVリーグ 2026-27 ハイライト男子 第6節ヴォレアス北海道 vs. 大阪ブルテオン(11/28)",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mLU1iMkgyVU9BMUptYjVsOXkyalFGQlNUUTZMY3F0blM1WW8tcUlHaF9aMzgxOC10Y2R4MXhuRUJDYlhFYjdQaGVneG9PUjNGUmFUU2lQdldKUjJt?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "11/28 23:04",
+   "ts": 1795874674.0,
+   "teams": [
+    "보레아스",
+    "오사카B"
+   ],
+   "title_kr": "【하이라이트】다이도생명SV리그 2026-27 하이라이트 남자 제6절 보레아스 vs. 오사카B (11/28)"
+  },
+  {
+   "title": "【ハイライト】大同生命SVリーグ 2026-27 ハイライト男子 第6節サントリーサンバーズ大阪 vs. ウルフドッグス名古屋(11/28)",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWQmhmeU5kRFdQaS1BQm1PQ2FzY2xyM0RxN0RIeE56My0tX3B1WG43V0ZrSXBXZlpsZlF4SnYyS2U4Y2FQRXdaUFZ5ZXN1elBfQWw2YzZlak9LUDJl?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "11/28 23:02",
+   "ts": 1795874559.0,
+   "teams": [
+    "산토리",
+    "WD나고야"
+   ],
+   "title_kr": "【하이라이트】다이도생명SV리그 2026-27 하이라이트 남자 제6절 산토리 vs. WD나고야 (11/28)"
   },
   {
    "title": "ホームで勢いをつかむ 今季初のストレート勝利／東レアローズ静岡",
@@ -126,7 +127,8 @@
    "lang": "ja",
    "time": "11/28 17:50",
    "ts": 1795855845.0,
-   "teams": []
+   "teams": [],
+   "title_kr": "나고야가 10승째 배구 SV리그"
   },
   {
    "title": "名古屋がサントリー下し10勝目／SVリーグ",
@@ -137,7 +139,8 @@
    "ts": 1795855779.0,
    "teams": [
     "산토리"
-   ]
+   ],
+   "title_kr": "나고야가 산토리 내려 10승째/SV리그"
   },
   {
    "title": "フォレストリーヴズ3連敗 バレーボールSVリーグ",
@@ -156,11 +159,12 @@
    "lang": "ja",
    "time": "11/28 16:42",
    "ts": 1795851720.0,
-   "teams": []
+   "teams": [],
+   "title_kr": "【SV리그】2세트째부터 들어간 북창도 약동. 3-1로 승리."
   },
   {
-   "title": "【速報】SVリーグ男子フラーゴラッド鹿児島２勝目 信州松本に３―１（南日本新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95MnNpekRnQWpEY1BObG5IR3A2NjdQMFdoU2xxOWJiaWRrejhDdDl0UTZjNVlQT252emZZdEk1WXFtbGdEckZESmZnMUhSQUd4SnlNWXRfYktoSmFCb0E4LWotdk5UcHF3MVNBcG96MFo5SEJpdURvZV9LVzRFTlE?oc=5",
+   "title": "【速報】SVリーグ男子フラーゴラッド鹿児島２勝目 信州松本に３―１ (南日本新聞)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm1JOVgzRm8wOVdIV3dzMFF6Rzd3LV9pMzMwQVJ1ZU5sVEZaSFlLdmxqQzhFQ09TdWE0dnBNYVUxRUNBdkFVSlRUcTRuTmpQZXJ6eXdlUWJOUUNFVGplR3I2Uklpc0txVzAzVjVPbGtJNFgxZWp4b3lMQnlIY19nVmlCRmVqWGtGNEJvdUJB?oc=5",
    "source": "Yahoo!ニュース",
    "lang": "ja",
    "time": "11/28 16:35",
@@ -168,19 +172,7 @@
    "teams": [
     "가고시마"
    ],
-   "title_kr": "【속보】SV리그 남자 가고시마 2승째 신슈 마츠모토에 3-1(남일본 신문)"
-  },
-  {
-   "title": "【速報】SVリーグ男子フラーゴラッド鹿児島２勝目 信州松本に３―１",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Xa1NqZXdqem5OYzJBMHh2bVh5MUNORDkxbnAyZ3Mwb3YtcG4xbUh1WWU0Q25PVGJsdnh3bUE4aFc2ZWo4a1dXR3NseFR1eS1Ta0pXUHRPZw?oc=5",
-   "source": "南日本新聞",
-   "lang": "ja",
-   "time": "11/28 16:25",
-   "ts": 1795850700.0,
-   "teams": [
-    "가고시마"
-   ],
-   "title_kr": "【속보】SV리그 남자 가고시마 2승째 신슈 마츠모토에 3-1"
+   "title_kr": "【속보】SV리그 남자 가고시마 2승째 신슈 마츠모토에 3-1 (남일본 신문)"
   },
   {
    "title": "SVリーグ男子フラーゴラッド鹿児島２勝目 信州松本に３―１",
@@ -193,6 +185,18 @@
     "가고시마"
    ],
    "title_kr": "SV리그 남자 가고시마 2승째 신슈 마츠모토에 3-1"
+  },
+  {
+   "title": "【速報】SVリーグ男子フラーゴラッド鹿児島２勝目 信州松本に３―１",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Xa1NqZXdqem5OYzJBMHh2bVh5MUNORDkxbnAyZ3Mwb3YtcG4xbUh1WWU0Q25PVGJsdnh3bUE4aFc2ZWo4a1dXR3NseFR1eS1Ta0pXUHRPZw?oc=5",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "time": "11/28 16:25",
+   "ts": 1795850700.0,
+   "teams": [
+    "가고시마"
+   ],
+   "title_kr": "【속보】SV리그 남자 가고시마 2승째 신슈 마츠모토에 3-1"
   },
   {
    "title": "SVリーグ男子フラーゴラッド鹿児島2勝目 信州松本に3―1",
@@ -215,7 +219,8 @@
    "ts": 1795805820.0,
    "teams": [
     "도쿄GB"
-   ]
+   ],
+   "title_kr": "도쿄GB가 6승째 배구 SV리그"
   },
   {
    "title": "2026-27 大同生命SV.LEAGUE MEN レギュラーシーズン 第4節 vs.フラーゴラッド鹿児島戦｜マッチデープログラム",
@@ -264,7 +269,8 @@
    "ts": 1795783439.0,
    "teams": [
     "도쿄GB"
-   ]
+   ],
+   "title_kr": "도쿄GB가 6승째/SV리그"
   },
   {
    "title": "WD名古屋のウルドくんが「GAKUSEI RUNWAY」に参加！ 初のランウェイ挑戦へ",
@@ -289,15 +295,6 @@
    "title_kr": "배구의 미래를 담당하는 중학생들 SV리그 U15의 현장에서 보인 육성의 가능성과 과제(배구 킹)"
   },
   {
-   "title": "バレーの未来を担う中学生たち SVリーグU15の現場から見えた育成の可能性と課題",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95Tk82RFk2dkp0Vi16aW5uTDVtZGhVR2ZJTW4yaXJObDlWdGNib1ZReF9EM3Zja3FERFZieWc1bHlZNVlFWkNuVE1CLXpqdV9kOF9rWEhoY3k5dmlhVjJz?oc=5",
-   "source": "ライブドアニュース",
-   "lang": "ja",
-   "time": "11/27 18:05",
-   "ts": 1795770300.0,
-   "teams": []
-  },
-  {
    "title": "12/6に行われる東京GBのホームゲームに『逃走中』のハンターが登場",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VQVoxenpMcFlVVzVCN21uTWIzWXZEUlpxUHdramtrNmd3ZVFSbmhuNDQwZXI2ajVldThkdFI0SnQ3SHQ3YUpjWEI2UFJZLV9iMkE?oc=5",
    "source": "バレーボールキング",
@@ -308,18 +305,6 @@
     "도쿄GB"
    ],
    "title_kr": "12/6에 행해지는 도쿄GB의 홈 게임에 「도주 중」의 헌터가 등장"
-  },
-  {
-   "title": "12/6に行われる東京GBのホームゲームに『逃走中』のハンターが登場（バレーボールキング）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDYTd5VWlBVUpjeG8wZUYzT056eGlMMlBYNzE2SmNfTGc2NjV0YzFmNmxHNTdQSnNmSThzR3prRGg5bDg2Q0ZBUDZpOVhmRUhMZGlweUctS3lkVm12Y0dyTDlPdVdEcW1UQnA0WGE5RWFpOXFJdUx3ZVdVSElSeW8?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "11/27 17:09",
-   "ts": 1795766986.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "12/6에 행해지는 도쿄GB의 홈 게임에 「도주 중」의 헌터가 등장 (배구 킹)"
   },
   {
    "title": "広島THの新加入選手に東海大のS當麻理人と中央大のOH舛本颯真が内定",
@@ -346,16 +331,16 @@
    "title_kr": "【배구】 히로시마 當麻理人과 舛本颯真의 내정을 발표(월간배구)"
   },
   {
-   "title": "【東京グレートベアーズ】ホームゲームに『逃走中』のハンター襲来あり！？",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5McXlNQ3ZaQWRncmN2eVJ4T2VyQ21Gc1dOZ253NnkycW5GWVkyUXE5dU5vV0xpNDFzc2RJM0k2alE2RnZyaGprR2R6bkgtdUMzeW4yc1Q0cEptQjVSWlZrNXdfWmdIcDFKZlV3VjRLSExRRldJSUE?oc=5",
-   "source": "Excite エキサイト",
+   "title": "都立高部活動の特別強化プロジェクトが始動　東京GBが上野高とタッグ",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tc1ZVM2pqTFBDLUk1X2NPZ2FQbXNSckhwNFRKQmNqR2lxOHpfMEtGMzV1MjVvRVZzdml3VXBoQUNvR1AzSWZnNHA1bXNpNVlFdmxUZ3A0MzI1ZFXSAWNBVV95cUxPcjcwV0FyeVI1cnk3Y2pvYUd6Q2tiQlQxRXRNRGRlM211NEpjOTN2WXpTRVNDNTRaa1ViWXVUUWFyMmxlVHhwTXR6TUxxUFoyRVBudUNYa09Sa0t3OHhvZnU5NEk?oc=5",
+   "source": "月バレ.com",
    "lang": "ja",
-   "time": "11/27 12:15",
-   "ts": 1795749300.0,
+   "time": "11/27 11:51",
+   "ts": 1795747881.0,
    "teams": [
     "도쿄GB"
    ],
-   "title_kr": "【도쿄GB】 홈 게임에 「도주 중」의 헌터 습격이있다!?"
+   "title_kr": "도립 고부 활동의 특별 강화 프로젝트가 시동 도쿄GB가 우에노 타카와 태그"
   },
   {
    "title": "​＜バレーボールSVリーグ＞東レ静岡に新加入のアラインが戦線復帰 サントリーでの優勝経験生かし、勝利に必要な「自信と熱量」もたらす",
@@ -369,19 +354,6 @@
     "산토리"
    ],
    "title_kr": "〈배구SV리그〉 도레이에 신가입의 얼라인이 전선 복귀 산토리에서의 우승 경험을 살려, 승리에 필요한 「자신과 열량」 가져온다"
-  },
-  {
-   "title": "2連敗中だった東京GB、2セットを先取された日鉄堺BZに逆転勝ち…クレクが25得点！",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0F2bDhTV1ZVbnBkOVFHV2o3VnEza3MwakIxSXVTS09SbnFQaHV2ZkxNR2dqbDRiRE5ZeV9GT2EyZEJPaXh2NGlRZW5wb2xCRWlhWDduRWpWU0N2LTc1VmJFNDBjd3ZBZUZ3UjRyYnFLN09GUVlPQzlhZXFPcUNINzd30gGHAUFVX3lxTE53NFBKTkpmOGtZdTdtdmFBRjhCdGU0RUZmakh6OHFqTHdvcVlKLXBONHc3X2lHTldUTGRsdTJWS1RTNExUQWNBaTRVZ0ZyRmZTUDczeUFWNXFWZ2U2cTFjYkVWbUZDdzB0eWRsVVhnYjBkaXVZR1RNUHZockV4NnV4dVc5TVMzbw?oc=5",
-   "source": "ｄメニューニュース",
-   "lang": "ja",
-   "time": "11/27 10:32",
-   "ts": 1795743120.0,
-   "teams": [
-    "도쿄GB",
-    "사카이"
-   ],
-   "title_kr": "2연패중이었던 도쿄GB, 2세트를 선취된 사카이에 역전 승리… 크렉이 25득점!"
   },
   {
    "title": "エースグレベア：東京GB柳田将洋がコート復帰「勝負の世界で3、4度と…」堺戦",
