@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "title": "サントリーサンバーズ大阪 vs. ウルフドッグス名古屋(11/29) 男子 第6節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OeUhSUDJfZWI3NzNVX3djMUN5aEpBRmhMcVdSNVhfVFI4NFliUkN3Vi1naXRwZGxVNnZLbEZNQnZRVlFWRkdUVnRpQ0p4SlNQQU9ya1BmeTg4NkhsR3RLYWZPOGhfSUZON0FjNGVvN00xdw?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "11/29 20:45",
+   "ts": 1795952709.0,
+   "teams": [
+    "산토리",
+    "WD나고야"
+   ],
+   "title_kr": "산토리 vs. WD나고야 (11/29) 남자 제6절【다이도생명SV리그 2026-27】"
+  },
+  {
    "title": "攻守かみ合いホーム連勝 今季初の2試合連続ストレート勝利／東レアローズ静岡",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aT3Y0SnR6SmJ5SENtR084SU5vUmRzd0YtVTdodzFjSGdCc1cwRmtOY3l2cXZDQmhYYzJBV19MSlVWSldyOUFxbTE1NkgxVldkdzZCU1BTaDllcnRwSG1sUVI3WFpmak1XMVhTbWk5aC14ZHc?oc=5",
    "source": "スポーツナビ",
@@ -9,7 +22,33 @@
    "ts": 1795949760.0,
    "teams": [
     "도레이"
-   ]
+   ],
+   "title_kr": "공수 맞물림 홈 연승 이번 시즌 첫 2경기 연속 스트레이트 승리/도레이"
+  },
+  {
+   "title": "東レアローズ静岡 vs. 広島サンダーズ(11/28) 男子 第6節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45MV8zMVNyeEM2eUgydFNkeElZa0tPVzc2Umt3NWF1ZHhpTlIyVWUyOThmX3ljUThxYXlmYUFjWGhTOWNwclk1TDNYVTRUQkdoS0Qyc21XUTBhQnlGc3dHMFp2V2lSSWNJRWFqRGFTOUtiUQ?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "11/29 19:33",
+   "ts": 1795948385.0,
+   "teams": [
+    "도레이",
+    "히로시마"
+   ],
+   "title_kr": "도레이 vs. 히로시마 (11/28) 남자 제6절【다이도생명SV리그 2026-27】"
+  },
+  {
+   "title": "大阪マーヴェラス vs. 東レアローズ滋賀(11/29) 女子 西地区 第7節【大同生命SVリーグ 2026-27】 | 新しい未来のテレビ",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZGNaa3NVOG5FYnhuU3ZGeHVubG9IczE2VnY4eTdFMTF4cUwwY3NiRDVZdENXY3hhZjFjVTlMcEJ5U1BMU09zQmdXQ3lueWhGbjVYWVJCc2tZc3czVGEwQmhLR1daX0NFaXE1UzVSYldfQQ?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "11/29 19:32",
+   "ts": 1795948379.0,
+   "teams": [
+    "도레이"
+   ],
+   "title_kr": "오사카 마벨라스 vs. 도레이 시가(11/29) 여자 니시 지구 제7절[다이도생명 SV리그 2026-27] | 새로운 미래의 TV"
   },
   {
    "title": "東レアローズ静岡がホーム戦連勝 広島をストレートで下す バレーSVリーグ男子",
@@ -20,7 +59,8 @@
    "ts": 1795948320.0,
    "teams": [
     "도레이"
-   ]
+   ],
+   "title_kr": "도레이가 홈전 연승 히로시마를 스트레이트로 내리는 배구 SV리그 남자"
   },
   {
    "title": "信州松本トライデンツ､今季初のストレート勝ち 強気な姿勢で接戦を制す【SVリーグ男子】",
@@ -31,56 +71,20 @@
    "ts": 1795946340.0,
    "teams": [
     "마쓰모토"
-   ]
+   ],
+   "title_kr": "마츠모토, 이번 시즌 첫 스트레이트 승리"
   },
   {
    "title": "男子はサントリーが8勝目／SVリーグ",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iQ3hiS3hyak92Uml5SWQzSjEzVVJIdFdtVmEzRDc0dkxsVFUyY3ZMOVNKalpkWHdwQnRZaWdsajJsOGtxaTNvMkNmNTBBTm11SXZjMFYwclR2UzRBNEdVb2lRaUdQRi1MZFRnSG5rcWF0RE43OUHSAYoBQVVfeXFMUDhpZ3RIazBxU0hQdFBDUUJlUlMyTnFtckJlZHdHRkhKdE1kOENLR3c3YUZfQ2VsTm92c2xLaVF2N3BRY2FtN2hwUFRxOVItWEhSbTVlbE5uZldXWklodjhKZlNPN0RnNGVfV0NrZlJHTTlYV0Y0dmpCclV0ZGlBMjRjcmE0OEgzSldR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGlndEhrMHFTSFB0UENRQmVSUzJOcW1yQmVkd0dGSEp0TWQ4Q0tHdzdhRl9DZWxOb3ZzbEtpUXY3cFFjYW03aHBQVHE5Ui1YSFJtNWVsTm5mV1daSWh2OEpmU083RGc0ZV9XQ2tmUkdNOVhXRjR2akJyVXRkaUEyNGNyYTQ4SDNKV1HSAYoBQVVfeXFMUDhpZ3RIazBxU0hQdFBDUUJlUlMyTnFtckJlZHdHRkhKdE1kOENLR3c3YUZfQ2VsTm92c2xLaVF2N3BRY2FtN2hwUFRxOVItWEhSbTVlbE5uZldXWklodjhKZlNPN0RnNGVfV0NrZlJHTTlYV0Y0dmpCclV0ZGlBMjRjcmE0OEgzSldR?oc=5",
    "source": "サンスポ",
    "lang": "ja",
    "time": "11/29 18:42",
    "ts": 1795945343.0,
    "teams": [
     "산토리"
-   ]
-  },
-  {
-   "title": "サントリーサンバーズ大阪 vs. ウルフドッグス名古屋(11/29) 男子 第6節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OeUhSUDJfZWI3NzNVX3djMUN5aEpBRmhMcVdSNVhfVFI4NFliUkN3Vi1naXRwZGxVNnZLbEZNQnZRVlFWRkdUVnRpQ0p4SlNQQU9ya1BmeTg4NkhsR3RLYWZPOGhfSUZON0FjNGVvN00xdw?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "11/29 18:41",
-   "ts": 1795945296.0,
-   "teams": [
-    "산토리",
-    "WD나고야"
    ],
-   "title_kr": "산토리 vs. WD나고야 (11/29) 남자 제6절【다이도생명SV리그 2026-27】"
-  },
-  {
-   "title": "東レアローズ静岡 vs. 広島サンダーズ(11/28) 男子 第6節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45MV8zMVNyeEM2eUgydFNkeElZa0tPVzc2Umt3NWF1ZHhpTlIyVWUyOThmX3ljUThxYXlmYUFjWGhTOWNwclk1TDNYVTRUQkdoS0Qyc21XUTBhQnlGc3dHMFp2V2lSSWNJRWFqRGFTOUtiUQ?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "11/29 18:33",
-   "ts": 1795944805.0,
-   "teams": [
-    "도레이",
-    "히로시마"
-   ],
-   "title_kr": "도레이 vs. 히로시마 (11/28) 남자 제6절【다이도생명SV리그 2026-27】"
-  },
-  {
-   "title": "ヴォレアス北海道 vs. 大阪ブルテオン(11/28) 男子 第6節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTERIOFpVcWZ2MHROUnc5MzBPWUMxbXZBZ2dxRmNQYTZIb29yRHNkZjZ1YTdBX3AwS1lmdXA3a0p1dHN4ZnFoWlZxc3hfLXpPMkpHRUxRdEF0Y1AxdkxkSFdReDdOaU81NkNMNGx2ZlpPZw?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "11/29 17:32",
-   "ts": 1795941162.0,
-   "teams": [
-    "보레아스",
-    "오사카B"
-   ]
+   "title_kr": "남자는 산토리가 8승째/SV리그"
   },
   {
    "title": "大阪Ｂが12/5限定のオンラインスクラッチくじを開催！",
@@ -91,7 +95,8 @@
    "ts": 1795938300.0,
    "teams": [
     "오사카B"
-   ]
+   ],
+   "title_kr": "오사카B가 12/5 한정 온라인 스크래치 복권을 개최!"
   },
   {
    "title": "大阪Bが12/5限定のオンラインスクラッチくじを開催！（バレーボールキング）",
@@ -102,16 +107,8 @@
    "ts": 1795938300.0,
    "teams": [
     "오사카B"
-   ]
-  },
-  {
-   "title": "【SVリーグ】岡山で１２勝目。次週、群馬でのAWAY戦に挑む",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mS2pYWGh5bmJieUgwYkdVWTlMRVlMc1czNFVNRjBfNjNjQXFhTEVEZTFMYTFfRWcxRDI2cTFmSk9DclZ1LVF3OEo2dmdldXVtNTI1Nzh1OHk4X2lCS2JTVEdrMUlWRnBjU2RqNXFGQi1Ld0U?oc=5",
-   "source": "スポーツナビ",
-   "lang": "ja",
-   "time": "11/29 15:25",
-   "ts": 1795933500.0,
-   "teams": []
+   ],
+   "title_kr": "오사카B가 12/5 한정 온라인 스크래치 복권 개최! (배구 킹)"
   },
   {
    "title": "サントリーがWD名古屋にストレート勝利！ GAME1の雪辱果たす【大同生命SVリーグ男子第6節GAME2】",
@@ -123,7 +120,8 @@
    "teams": [
     "산토리",
     "WD나고야"
-   ]
+   ],
+   "title_kr": "산토리 가 WD나고야에 스트레이트 승리! GAME1의 설욕과 타스"
   },
   {
    "title": "【速報】ＳＶリーグ男子・フラーゴラッド鹿児島、連勝ならず 信州松本に０―３（南日本新聞）",
@@ -134,7 +132,8 @@
    "ts": 1795931722.0,
    "teams": [
     "가고시마"
-   ]
+   ],
+   "title_kr": "【속보】SV리그 남자·가고시마, 연승하지 않고 신슈 마츠모토에 0-3(남일본 신문)"
   },
   {
    "title": "【速報】ＳＶリーグ男子・フラーゴラッド鹿児島、連勝ならず 信州松本に０―３",
@@ -145,7 +144,8 @@
    "ts": 1795931280.0,
    "teams": [
     "가고시마"
-   ]
+   ],
+   "title_kr": "【속보】SV리그 남자·가고시마, 연승하지 않고 신슈 마츠모토에 0-3"
   },
   {
    "title": "ＳＶリーグ男子・フラーゴラッド鹿児島、連勝ならず 信州松本に０―３",
@@ -156,7 +156,8 @@
    "ts": 1795931280.0,
    "teams": [
     "가고시마"
-   ]
+   ],
+   "title_kr": "SV리그 남자·가고시마, 연승하지 않고 신슈 마츠모토에 0-3"
   },
   {
    "title": "ヴォレアス北海道、昨季覇者の大阪ブルテオンにストレート勝ち SVリーグ男子の試合結果",
@@ -170,19 +171,6 @@
     "오사카B"
    ],
    "title_kr": "보레아스, 지난 시즌 패자 오사카B에 스트레이트 승리 SV리그 남자 경기 결과"
-  },
-  {
-   "title": "ＳＶリーグ ヴォレアス 大阪Ｂに公式戦初勝利 イエスタ4連敗",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwdjBTdVJMc0RRMmlsakxuRk05c0xYMWo4UmpqeHdGNGtFMW81R2NrZmtJOTRkZi05dW1GYkstS3pCckMyZzR4cUh2aEFIaWRMVm9hUHNhMHRGQQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "lang": "ja",
-   "time": "11/29 04:00",
-   "ts": 1795892400.0,
-   "teams": [
-    "보레아스",
-    "오사카B"
-   ],
-   "title_kr": "SV리그 보레아스 오사카B 에 공식전 첫승리 예스타 4연패"
   },
   {
    "title": "【バレー】ヴォレアスが大阪Bに公式戦初勝利。WD名古屋が10勝目。東レ静岡とF鹿児島が連敗を止める SV男子",
@@ -211,18 +199,6 @@
     "가고시마"
    ],
    "title_kr": "SV리그 남자 · 가고시마 , 9 싸움 백성 신슈 마츠모토에 3-1 이상의 형태, 서브로부터 흐름"
-  },
-  {
-   "title": "静岡まで来てまたGAME1乾杯の広島サンダーズになぜ？と問いかける…～ちゃこのSVリーグレポート",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEUGN0ZVFuZDN5QnNJREZtUFVQWEFUTHowWXBqY2hHNGtIR1BXQ3RZVUlUSXJnUm5wOXdxckw1bkRGVzBnMWpudXg0bXbSAUxBVV95cUxQRFBjdGVRbmQzeUJzSURGbVBVUFhBVEx6MFlwamNoRzRrSEdQV0N0WVVJVElyZ1JucDl3cXJMNW5ERlcwZzFqbnV4NG12?oc=5",
-   "source": "ひろスポ！",
-   "lang": "ja",
-   "time": "11/28 23:06",
-   "ts": 1795874763.0,
-   "teams": [
-    "히로시마"
-   ],
-   "title_kr": "시즈오카까지 와서 또 GAME1 건배의 히로시마에 왜?라고 묻는다…"
   },
   {
    "title": "【ハイライト】大同生命SVリーグ 2026-27 ハイライト男子 第6節ヴォレアス北海道 vs. 大阪ブルテオン(11/28)",
@@ -323,7 +299,8 @@
    "lang": "ja",
    "time": "11/28 17:50",
    "ts": 1795855845.0,
-   "teams": []
+   "teams": [],
+   "title_kr": "나고야가 10승째 배구 SV리그"
   },
   {
    "title": "名古屋がサントリー下し10勝目／SVリーグ",
@@ -430,18 +407,6 @@
     "사카이"
    ],
    "title_kr": "【배구】도쿄GB가 사카이에 2연승해, 5위에 부상 SV남자(배구 매거진)"
-  },
-  {
-   "title": "東京GBが6勝目／SVリーグ",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjJDMVBQZlN4MGhLbGlWU3VnSEVWNUlVR2F3dDF2WmVKMlVuU1BpejRILVhQcFd5N2YtTFFPdXFNSlVMQlJoNVNCSjJJTEFmaV9yeDBzMmxMZHZkOHpvampIcl9qZHozcWNmMEZPdDQtQ21MaTg2ZktZSzZxaUlfdjMtSXk0ZnpKcGfSAYoBQVVfeXFMUG4yQzFQUGZTeDBoS2xpVlN1Z0hFVjVJVUdhd3QxdlplSjJVblNQaXo0SC1YUHBXeTdmLUxRT3VxTUpVTEJSaDVTQkoySUxBZmlfcngwczJsTGR2ZDh6b2pqSHJfamR6M3FjZjBGT3Q0LUNtTGk4NmZLWUs2cWlJX3YzLUl5NGZ6SnBn?oc=5",
-   "source": "サンスポ",
-   "lang": "ja",
-   "time": "11/27 21:43",
-   "ts": 1795783439.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "도쿄GB가 6승째/SV리그"
   }
  ]
 }
