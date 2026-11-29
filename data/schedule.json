@@ -2236,11 +2236,26 @@
    "home": "마쓰모토",
    "away": "가고시마",
    "venue": "ANC 아레나",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 6,
    "url": "https://www.svleague.jp/match/detail/38033/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38033"
+   "sets": [
+    [
+     25,
+     20
+    ],
+    [
+     28,
+     26
+    ],
+    [
+     26,
+     24
+    ]
+   ],
+   "sh": 3,
+   "sa": 0
   },
   {
    "gid": "sv38031",
@@ -2251,11 +2266,30 @@
    "home": "보레아스",
    "away": "오사카B",
    "venue": "릭&수 아사히카와 체육관",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 6,
    "url": "https://www.svleague.jp/match/detail/38031/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38031"
+   "sets": [
+    [
+     24,
+     26
+    ],
+    [
+     37,
+     35
+    ],
+    [
+     29,
+     27
+    ],
+    [
+     25,
+     19
+    ]
+   ],
+   "sh": 3,
+   "sa": 1
   },
   {
    "gid": "sv38039",
@@ -2266,11 +2300,26 @@
    "home": "산토리",
    "away": "WD나고야",
    "venue": "오키니 아레나 마이시마",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 6,
    "url": "https://www.svleague.jp/match/detail/38039/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38039"
+   "sets": [
+    [
+     26,
+     24
+    ],
+    [
+     27,
+     25
+    ],
+    [
+     25,
+     17
+    ]
+   ],
+   "sh": 3,
+   "sa": 0
   },
   {
    "gid": "sv38035",
@@ -2281,11 +2330,26 @@
    "home": "도레이",
    "away": "히로시마",
    "venue": "기타사토 아레나 후지",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 6,
    "url": "https://www.svleague.jp/match/detail/38035/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38035"
+   "sets": [
+    [
+     25,
+     22
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     23
+    ]
+   ],
+   "sh": 3,
+   "sa": 0
   },
   {
    "gid": "sv38037",
@@ -2296,11 +2360,30 @@
    "home": "스팅스아이치",
    "away": "홋카이도YS",
    "venue": "오카자키 중앙공원 체육관",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 6,
    "url": "https://www.svleague.jp/match/detail/38037/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38037"
+   "sets": [
+    [
+     25,
+     18
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     19,
+     25
+    ],
+    [
+     25,
+     22
+    ]
+   ],
+   "sh": 3,
+   "sa": 1
   },
   {
    "gid": "sv38050",
