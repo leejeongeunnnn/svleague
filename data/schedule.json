@@ -2572,8 +2572,8 @@
    "home": "오사카B",
    "away": "스팅스아이치",
    "venue": "글리온 아레나 고베",
-   "state": "live",
-   "status": "2세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 7,
    "url": "https://www.svleague.jp/match/detail/38046/",
    "sets": [
@@ -2582,11 +2582,15 @@
      17
     ],
     [
-     13,
-     8
+     25,
+     16
+    ],
+    [
+     25,
+     22
     ]
    ],
-   "sh": 1,
+   "sh": 3,
    "sa": 0
   },
   {
