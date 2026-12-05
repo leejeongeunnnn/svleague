@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 05:38",
+ "updated_at": "2026-12-05 11:34",
  "source": "SV리그 공식 사이트 선수 명단",
  "coaches": {
   "보레아스": {
@@ -51,7 +51,9 @@
    "roman": "Fujita Takanori"
   }
  },
- "no_korean_name": [],
+ "no_korean_name": [
+  "エレ・ヘイスカネン"
+ ],
  "teams": {
   "보레아스": [
    {
@@ -2419,6 +2421,22 @@
     ]
    },
    {
+    "code": "6118",
+    "no": 24,
+    "name": "エレ・ヘイスカネン",
+    "roman": "Jere Heiskanen",
+    "pos": "OH",
+    "img": null,
+    "birth": "2000-07-27",
+    "age": 26,
+    "height": 192,
+    "reach": null,
+    "nation": "フィンランド",
+    "hometown": "フィンランド",
+    "school": "フィンランド",
+    "career": []
+   },
+   {
     "code": "5427",
     "no": 29,
     "name": "大前 隆貴",
@@ -4563,7 +4581,7 @@
     "pos": "MB",
     "img": "data/photos/6038.webp",
     "birth": "1998-12-05",
-    "age": 27,
+    "age": 28,
     "height": 205,
     "reach": null,
     "nation": "ブラジル",
@@ -6065,7 +6083,7 @@
     "img": "data/photos/4625.webp",
     "birth": "2003-03-04",
     "age": 23,
-    "height": 193,
+    "height": 194,
     "reach": null,
     "nation": "日本",
     "hometown": "神奈川県",
@@ -6171,7 +6189,7 @@
     "img": "data/photos/5583.webp",
     "birth": "1997-10-10",
     "age": 29,
-    "height": 194,
+    "height": 193,
     "reach": null,
     "nation": "フィリピン",
     "hometown": "フィリピン",
@@ -6265,7 +6283,7 @@
     "img": "data/photos/6045.webp",
     "birth": "1999-12-04",
     "age": 27,
-    "height": 200,
+    "height": 202,
     "reach": null,
     "nation": "カナダ",
     "hometown": "カナダ",
