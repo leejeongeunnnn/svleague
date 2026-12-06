@@ -2602,11 +2602,34 @@
    "home": "가고시마",
    "away": "사카이",
    "venue": "F아레나 이치키쿠시키노",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 7,
    "url": "https://www.svleague.jp/match/detail/38051/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38051"
+   "sets": [
+    [
+     25,
+     19
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     25,
+     18
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     27,
+     25
+    ]
+   ],
+   "sh": 3,
+   "sa": 2
   },
   {
    "gid": "sv38041",
@@ -2617,11 +2640,26 @@
    "home": "홋카이도YS",
    "away": "마쓰모토",
    "venue": "기타가스 아레나 삿포로46",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 7,
    "url": "https://www.svleague.jp/match/detail/38041/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38041"
+   "sets": [
+    [
+     28,
+     26
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     25,
+     15
+    ]
+   ],
+   "sh": 3,
+   "sa": 0
   },
   {
    "gid": "sv38045",
@@ -2632,11 +2670,26 @@
    "home": "WD나고야",
    "away": "도레이",
    "venue": "엔트리오",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 7,
    "url": "https://www.svleague.jp/match/detail/38045/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38045"
+   "sets": [
+    [
+     27,
+     25
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     22
+    ]
+   ],
+   "sh": 3,
+   "sa": 0
   },
   {
    "gid": "sv38043",
@@ -2647,11 +2700,30 @@
    "home": "도쿄GB",
    "away": "보레아스",
    "venue": "요요기 제1체육관",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 7,
    "url": "https://www.svleague.jp/match/detail/38043/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38043"
+   "sets": [
+    [
+     25,
+     21
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     13,
+     25
+    ],
+    [
+     15,
+     25
+    ]
+   ],
+   "sh": 1,
+   "sa": 3
   },
   {
    "gid": "sv38049",
@@ -2662,11 +2734,26 @@
    "home": "히로시마",
    "away": "산토리",
    "venue": "에프피코 아레나 후쿠야마",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 7,
    "url": "https://www.svleague.jp/match/detail/38049/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38049"
+   "sets": [
+    [
+     32,
+     34
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     22,
+     25
+    ]
+   ],
+   "sh": 0,
+   "sa": 3
   },
   {
    "gid": "sv38047",
@@ -2677,11 +2764,30 @@
    "home": "오사카B",
    "away": "스팅스아이치",
    "venue": "글리온 아레나 고베",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "4세트 진행 중",
    "round": 7,
    "url": "https://www.svleague.jp/match/detail/38047/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38047"
+   "sets": [
+    [
+     21,
+     25
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     10,
+     8
+    ]
+   ],
+   "sh": 1,
+   "sa": 2
   },
   {
    "gid": "sv38052",
