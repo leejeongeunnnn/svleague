@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "title": "ヴォレアスが東京GBにアウェイで2連勝し、再び4位に浮上。北海道YSが初のホーム2連勝、F鹿児島が今季3勝目 SV男子",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PZGlQazBxZjRqdVlUbmZFcFQxTUd4eHMtZkUxamxoM2l5Q183OTFhSlFPYzMxcUFCT2gwdl9zOHVJWjhlZjNlbGpIZDJwZw?oc=5",
+   "source": "バレーボールマガジン",
+   "lang": "ja",
+   "time": "12/07 12:30",
+   "ts": 1796614213.0,
+   "teams": [
+    "보레아스",
+    "도쿄GB",
+    "홋카이도YS",
+    "가고시마"
+   ],
+   "title_kr": "보레아스가 도쿄GB에 어웨이에서 2연승, 다시 4위로 부상. 홋카이도YS가 첫 홈 2연승, 가고시마가 이번 시즌 3승째 SV남자"
+  },
+  {
+   "title": "【SVリーグ】「また一つ自分の武器が増えた」澤口将太郎のサーブも光り、北海道イエロースターズが年内最後のホーム2連戦を連勝で飾る",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXMkVwYXJYLUlySTZPOE1adlo4TkZ0S2VIMF9BWlZWbXlIekJYbVlOcll1RmNvTE16WjlnYVBBTVNHVmZlSUJrVldPd0tNUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "lang": "ja",
+   "time": "12/07 10:00",
+   "ts": 1796605200.0,
+   "teams": [
+    "홋카이도YS"
+   ],
+   "title_kr": "【SV리그】「또 하나 자신의 무기가 늘어났다」사와구치 쇼타로의 서브도 빛나고, 홋카이도YS가 연내 마지막 홈 2연전을 연승으로 장식한다"
+  },
+  {
+   "title": "アリーザ愛知 vs. 東レアローズ滋賀(12/06) 女子 西地区 第8節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Cc3RaeWt3NVUxUk1NOEE4QWlnVmdNUmFuNDdzSjZaUUpveDU3SUhIUGI2LVEtcXE4MWNTVkk2RHU4ZnFROUNMcV9rY3lpcTVsRVVmdzMteF9uZ0FTV2NzZk5xRGxISkFEZUJkV2JUcUZfZw?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/07 09:08",
+   "ts": 1796602106.0,
+   "teams": [
+    "도레이"
+   ],
+   "title_kr": "아리자 아이치 vs. 도레이 시가(12/06) 여자 니시 지구 제8절【다이도생명 SV리그 2026-27】"
+  },
+  {
+   "title": "【バレー】ヴォレアスが東京GBにアウェイで2連勝し、再び4位に浮上。北海道YSが初のホーム2連勝、F鹿児島が今季3勝目 SV男子（バレーボールマガジン）",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekgtUDltUklUVFBhTG1uaDdzYmFvNzg5ajIyR3RwR2k2MFRKeEpwVDRnX1JadXZQRVlVZGQ0U1FleWg5R2g4b0F0SHlaQkMyUTRhSkF2Ym5KU1hIaDZ1UkEwZV9BcTRyTFFtX2o5Y1IzOGc5R09zS0JZTnlIc1RoZ01NNFdiZklN?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/07 06:55",
+   "ts": 1796594153.0,
+   "teams": [
+    "보레아스",
+    "도쿄GB",
+    "홋카이도YS",
+    "가고시마"
+   ],
+   "title_kr": "【배구】 보레아스가 도쿄GB에 어웨이에서 2연승, 다시 4위로 부상. 홋카이도YS가 첫 홈 2연승, 가고시마가 이번 시즌 3승째 SV남자(배구 매거진)"
+  },
+  {
    "title": "ヴォレアス、トップリーグ参入後初の4連勝 イエスタは2連勝 男子バレー",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lal9OWVVhVldhOE5iTFBVWVJXWVRrNDdVSUVXbkhoNWpyMTR0TnFrRkNfZ3RzNGl0Q2YxcTBHTGJWR1JEQVFFQXI3dm9SMldzbWZ2dC1fcVpTUQ?oc=5",
    "source": "北海道新聞デジタル",
@@ -50,9 +104,9 @@
    "title_kr": "【SV 남자 결과】 가고시마가 SV 참가 후 처음으로 홈전에서 백성! 연승한 홋카이도YS가 10위에 부상"
   },
   {
-   "title": "バレーボール、名古屋が12勝目 SVリーグ、大阪Bも勝利",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlMHliZlhaM09JWHQtLVFXNlJUbEtsNGtkOWQ4SEl3ZVBOd29VODFidHQzLU9XUTNRbklHZEpSTERaSGRIOU1KUEJGZw?oc=5",
-   "source": "47NEWS",
+   "title": "バレーボール、名古屋が12勝目　SVリーグ、大阪Bも勝利",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RcHh5bEl4V0NudUtBekp5WUtSVUpmM1ZJbno2aEVRS2VmMWRtcUdoRmVRY1NTZm9WM3FMRUJnUGZZbV9wMlJ2Y1VoNW84elVYbVFqU2NsY0NmQXlNQXZrVm9GWWpvRUFxLWlTZnhvS25QR0xh0gF0QVVfeXFMTlFweHlsSXhXQ251S0F6SnlZS1JVSmYzVkluejZoRVFLZWYxZG1xR2hGZVFjU1Nmb1YzcUxFQmdQZlltX3AyUnZjVWg1bzh6VVhtUWpTY2xjQ2ZBeU1BdmtWb0ZZam9FQXEtaVNmeG9LblBHTGE?oc=5",
+   "source": "Infoseek",
    "lang": "ja",
    "time": "12/06 21:07",
    "ts": 1796558831.0,
@@ -72,6 +126,16 @@
     "오사카B"
    ],
    "title_kr": "배구, 나고야가 12승째 SV리그, 오사카B도 승리(공동통신)"
+  },
+  {
+   "title": "男子は名古屋が12勝目、女子は群馬がSAGA久光に逆転勝ち バレーボールSVリーグ",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lb25OWkVqblJfSXdCUHRHUVRwUUVldEFlRVlDMlFJTm1FMk9WQlIxSjNsdjN6ME9zV0lBTTgxNlcwNmNBa2gtT0V1UnQ0ZHphdDFnbHFVVnFsOENESzg2UzFhQU9HMVR1UVBHeFVyUnFlazVUZWc?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "time": "12/06 20:52",
+   "ts": 1796557963.0,
+   "teams": [],
+   "title_kr": "남자는 나고야가 12승째, 여자는 군마가 SAGA 히사미츠에 역전 승리 배구 SV리그"
   },
   {
    "title": "信州松本トライデンツ2連敗 北海道YSにストレート負け【SVリーグ】",
@@ -101,7 +165,7 @@
   },
   {
    "title": "フラーゴラッド鹿児島 SVリーグホーム初勝利 セットカウント3対2で堺を破る",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBUlI3VlBmUGxUeDFYandRa041dU9TVWZqenZEanJJckNnWklIejhzb0wtbFA1bk1KRnBIWEZSS3FYNVRpRldoV1VyQm9CbVVsVy1TSVdTSTFmSEs2MklOUzJWejRvYUk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xdFN0ZnBUQlo3V2tvUGNSWkxiWUZYMkVnTDVrNlFGSGFYNXdVSjRNeEx0UGxocUdGbzJiNktLUG5oYWM5OTFBYTljM3k5N1hQM1FpZHVCdw?oc=5",
    "source": "TBS NEWS DIG",
    "lang": "ja",
    "time": "12/06 18:09",
@@ -183,6 +247,18 @@
     "가고시마"
    ],
    "title_kr": "SV리그 남자 가고시마, 홈 첫승리 닛테츠 사카이에 3-2"
+  },
+  {
+   "title": "WD名古屋がU15チームの入団セレクションを実施！ 来年1/4まで申込受付",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wQWJJM0tOSDJGNkQ0d2RHRjdTLWdMWGdJSjREOXZjTGJBRFFuTk50ZEE4bmMyNjV3b3dJMGp5OVNSSjQyNEtxczYzdlBHM1kzX08xU1dJNjlnbHZRdDVV?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "time": "12/06 15:35",
+   "ts": 1796538932.0,
+   "teams": [
+    "WD나고야"
+   ],
+   "title_kr": "WD 나고야가 U15 팀의 입단 선택을 실시! 내년 1/4까지 신청 접수"
   },
   {
    "title": "バレーボールの天皇杯・皇后杯とは？ SVリーグとの違いと日本一を決める仕組みを解説",
@@ -278,21 +354,6 @@
    "title_kr": "「겨우“배구 선수”라고 말할 수 있게 되었다”... 도레이 난바 다카히로가 말하는 키오쿠와 미라이"
   },
   {
-   "title": "【バレー】ヴォレアスが東京GBにアウェイで2連勝し、再び4位に浮上。北海道YSが初のホーム2連勝、F鹿児島が今季3勝目 SV男子（バレーボールマガジン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01UXpqMFlkazRxVGxjSGQ5VXVfaldBWFlzTlJUWTlGVGFETmVjcGd3cEhaZVp0WlpNM016cV81X091RXoxS1hISGtWak9Sa1lWdldFQUg1NWJORUY0OC11S3ZYOGszeVg2d2RIZGp2VTVjLURFYjh0eDY5ZE9NUFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/05 17:00",
-   "ts": 1796457600.0,
-   "teams": [
-    "보레아스",
-    "도쿄GB",
-    "홋카이도YS",
-    "가고시마"
-   ],
-   "title_kr": "【배구】 보레아스가 도쿄GB에 어웨이에서 2연승, 다시 4위로 부상. 홋카이도YS가 첫 홈 2연승, 가고시마가 이번 시즌 3승째 SV남자(배구 매거진)"
-  },
-  {
    "title": "【SVリーグ】東西首位対決。GAME１を制す。明日のGAME2に向けいい準備をしていく",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wNVY1Q2xYSW5YMU9IZEYxZFEyOENHTGR6NTk0NHFFeU9OejQ0WUZIMDF3cEJGZDZOeTVMM2E4bmp3LWRnV21LNmFvdV9pNHEzeEM0OEhDWlZ3SktsQXVBMkRyVEpqV0tVUGlScE03OUV3em8?oc=5",
    "source": "スポーツナビ",
@@ -301,18 +362,6 @@
    "ts": 1796456700.0,
    "teams": [],
    "title_kr": "【SV리그】동서 선두 대결. GAME1을 제어한다. 내일 GAME2를 위해 좋은 준비를 해 나갈 것입니다."
-  },
-  {
-   "title": "【速報】ＳＶリーグ男子・フラーゴラッド鹿児島、ホーム初勝利ならず 日鉄堺に１―３ (南日本新聞)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3Y2VDcxMkNuS2xKd3hqamtPQUlvTEF3RVdzaGZXU0IzbjE1b0xsOVVKdVlfZXlENUVVQU1UVmd4MlRlVHhJX3dodGxjcDJ1dVRERE9oLWt6bWU1U0RZV0llLXVDY25YaUZHOFB4N1BxVnNfelo0ekxzR0wwelRKaDJxZTRjM1loVnBhbnpB?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/05 16:35",
-   "ts": 1796456127.0,
-   "teams": [
-    "가고시마"
-   ],
-   "title_kr": "【속보】SV리그 남자·가고시마, 홈 첫 승리가 아니고 닛테츠 사카이에 1-3 (남일본 신문)"
   },
   {
    "title": "【速報】ＳＶリーグ男子・フラーゴラッド鹿児島、ホーム初勝利ならず 日鉄堺に１―３",
@@ -369,92 +418,6 @@
    "ts": 1796450460.0,
    "teams": [],
    "title_kr": "[사진]히치시의 구급 구명사가 SV리그·후라고라 홈전에서 첫 주심――「순간의 판단은 구급 활동과 같다」 「배구를 하는 아이가 늘어나면」"
-  },
-  {
-   "title": "【2026/11/21 ハイライト】2026-27 大同生命SV.LEAGUE MEN 第5節 GAME1 大阪Ｂ vs 松本TD",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zMUt3VWszTUJJTF9fRm8ybEJDaU5ySG5aSk1GWjZGUjVmMU9MeHFkRGU0TTBEbTFoQU0xVU1sVl9CRUx4MkdvNWZxUGIxLXpkaEdaZTY4SWRfSktC?oc=5",
-   "source": "スポーツナビ",
-   "lang": "ja",
-   "time": "12/05 13:00",
-   "ts": 1796443216.0,
-   "teams": [
-    "오사카B",
-    "마쓰모토"
-   ],
-   "title_kr": "【2026/11/21 하이라이트】2026-27 다이도생명SV리그 MEN 제5절 GAME1 오사카B vs 마츠모토"
-  },
-  {
-   "title": "ヴォレアスに近畿大の秦健太郎と東海大の栗生澤が入団決定！",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9neWcySGdmbGdYVlpER09MYjdtcC1UbVpnZW04YUNTenl3MldCdFg4bmNUSDZlNWdlMjFBalJ2RlNIdDNCREZEYXBldXNoZlpXRXc?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/05 12:42",
-   "ts": 1796442151.0,
-   "teams": [
-    "보레아스"
-   ],
-   "title_kr": "보레아스에 킨키대의 진타로와 도카이대의 쿠리이자와가 입단 결정!"
-  },
-  {
-   "title": "東京GBにフィンランド代表のOHエレ・ヘイスカネンが加入！ （バレーボールキング）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ENEtZMDk3cnRTaVNFVTMzd1p3cjA4dC1tbjBCV0Q5TVNlWEY4ZEJQeDVjTDh2NzJFeG1GRFBKR0FrZFpsX2RKLXNVS1dRbkw1Vlk0bS1hbE9uRHZHZ1ZmV1paYlM5UVk3OTRlTlA3dDBhWVJqTGU3MmlTQld4N0E?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/05 12:18",
-   "ts": 1796440709.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "도쿄GB에 핀란드 대표의 OH 일레 헤이스 카넨이 가입! (배구 킹)"
-  },
-  {
-   "title": "大阪Bの12/6ホーム戦に「おはよう朝日です」のおきたくんが来場決定！",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tZndkdkZ3MUd2d0x3XzZERU80TkxRRnBHb25jWGpQN1Rzell0aVZ4SUd5MVFtRE1fLXdiVk14SExUWGhhUTZJR3lycmFtUUhXbUY0RjRJZl9yaTVTaFp3N3BvN2w?oc=5",
-   "source": "千葉テレビ放送",
-   "lang": "ja",
-   "time": "12/05 09:51",
-   "ts": 1796431878.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "오사카B의 12/6 홈전에 「안녕하세요 아사히입니다」의 오키타군이 입장 결정!"
-  },
-  {
-   "title": "WD名古屋がU15チームの入団セレクションを実施！ 来年1/4まで申込受付",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wbk5mOHhqRGtkNHQ2QUVzTzBYdWNuZzFkRUFOdzVPVFY1ZnlCUUtnRVNMT2RCY3pDRFJ6UXBnY3BEUWNqcUVBd291R2szTEJyaTBoR3gzUFJ6alV2aFozeE1QSU0?oc=5",
-   "source": "千葉テレビ放送",
-   "lang": "ja",
-   "time": "12/05 09:21",
-   "ts": 1796430078.0,
-   "teams": [
-    "WD나고야"
-   ],
-   "title_kr": "WD 나고야가 U15 팀의 입단 선택을 실시! 내년 1/4까지 신청 접수"
-  },
-  {
-   "title": "【バレーボール・SVリーグ】「VC長野トライデンツ」チーム名を「信州松本トライデンツ」に変更…練習拠点は引き続き南箕輪村と岡谷市、ホームゲーム8割以上を松本で…1試合平均2500人の集客目指す",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBycndRdFhmc0JkQ0VPYTlKZGJnNm1WTnV5aFJvemF1TzRHUjNFR3dDQkh2RnIxQnBLcDlRb3Z6UnZyX3FRS1dheEVnRXJUanpQNlBzLUp5V2VISUlfMVBz?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "time": "12/05 09:17",
-   "ts": 1796429832.0,
-   "teams": [
-    "마쓰모토"
-   ],
-   "title_kr": "【배구·SV리그】 「VC 나가노 마츠모토」팀명을 「마츠모토」로 변경…"
-  },
-  {
-   "title": "東京グレートベアーズ vs. ヴォレアス北海道(12/05) 男子 第7節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVnZiZkVvYTZaamlFd19jSXMyNVB3VVV6MHlKQzlyV3Y3b1hCZlFvWnNTSnZnem42WXVkMlZ4WkhKUFZyZ2M0UXA4em1VV0pucTVxdlpTbjVIeUJONWlrMWNfcTY1aHJWVmIzeGs2dDVYUQ?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "12/05 08:25",
-   "ts": 1796426759.0,
-   "teams": [
-    "도쿄GB",
-    "보레아스"
-   ],
-   "title_kr": "도쿄GB vs. 보레아스 (12/05) 남자 제7절【다이도생명SV리그 2026-27】"
   }
  ]
 }
