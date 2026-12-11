@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 17:57",
+ "updated_at": "2026-12-11 19:28",
  "source": "SV리그 공식 사이트 선수 명단",
  "coaches": {
   "보레아스": {
@@ -52,7 +52,8 @@
   }
  },
  "no_korean_name": [
-  "エレ・ヘイスカネン"
+  "エレ・ヘイスカネン",
+  "磯脇 侑真"
  ],
  "teams": {
   "보레아스": [
@@ -3374,6 +3375,35 @@
       "srv": 8.5,
       "rcv": 75.0,
       "pts": 93
+     }
+    ]
+   },
+   {
+    "code": "5702",
+    "no": 23,
+    "name": "磯脇 侑真",
+    "roman": "Isowaki Yuma",
+    "pos": "L",
+    "img": null,
+    "birth": "2004-07-30",
+    "age": 22,
+    "height": 180,
+    "reach": 330,
+    "nation": "日本",
+    "hometown": "鹿児島県",
+    "school": "明治大学",
+    "career": [
+     {
+      "season": "2025-26 大同生命SV.LEAGUE MEN",
+      "team": "VC長野トライデンツ",
+      "g": 12,
+      "s": 40,
+      "atk": null,
+      "blk": null,
+      "ace": 0,
+      "srv": null,
+      "rcv": 47.4,
+      "pts": 0
      }
     ]
    },
