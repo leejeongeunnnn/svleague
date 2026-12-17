@@ -4459,6 +4459,21 @@
    "ticket": "https://ticket-v.jp/ticket/?id=38162"
   },
   {
+   "gid": "sv38160",
+   "date": "2027-03-13",
+   "time": "15:05",
+   "kind": "regular",
+   "series": "",
+   "home": "보레아스",
+   "away": "히로시마",
+   "venue": "아리아케 콜로세움",
+   "state": "scheduled",
+   "status": "",
+   "round": 17,
+   "url": "https://www.svleague.jp/match/detail/38160/",
+   "ticket": "https://ticket-v.jp/ticket/?id=38160"
+  },
+  {
    "gid": "sv38168",
    "date": "2027-03-13",
    "time": "15:05",
@@ -4489,21 +4504,6 @@
    "ticket": "https://ticket-v.jp/ticket/?id=38164"
   },
   {
-   "gid": "sv38160",
-   "date": "2027-03-13",
-   "time": "",
-   "kind": "regular",
-   "series": "",
-   "home": "보레아스",
-   "away": "히로시마",
-   "venue": "아리아케 콜로세움",
-   "state": "scheduled",
-   "status": "",
-   "round": 17,
-   "url": "https://www.svleague.jp/match/detail/38160/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38160"
-  },
-  {
    "gid": "sv38171",
    "date": "2027-03-14",
    "time": "13:05",
@@ -4517,6 +4517,21 @@
    "round": 17,
    "url": "https://www.svleague.jp/match/detail/38171/",
    "ticket": "https://ticket-v.jp/ticket/?id=38171"
+  },
+  {
+   "gid": "sv38161",
+   "date": "2027-03-14",
+   "time": "13:05",
+   "kind": "regular",
+   "series": "",
+   "home": "보레아스",
+   "away": "히로시마",
+   "venue": "아리아케 콜로세움",
+   "state": "scheduled",
+   "status": "",
+   "round": 17,
+   "url": "https://www.svleague.jp/match/detail/38161/",
+   "ticket": "https://ticket-v.jp/ticket/?id=38161"
   },
   {
    "gid": "sv38169",
@@ -4577,21 +4592,6 @@
    "round": 17,
    "url": "https://www.svleague.jp/match/detail/38165/",
    "ticket": "https://ticket-v.jp/ticket/?id=38165"
-  },
-  {
-   "gid": "sv38161",
-   "date": "2027-03-14",
-   "time": "",
-   "kind": "regular",
-   "series": "",
-   "home": "보레아스",
-   "away": "히로시마",
-   "venue": "아리아케 콜로세움",
-   "state": "scheduled",
-   "status": "",
-   "round": 17,
-   "url": "https://www.svleague.jp/match/detail/38161/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38161"
   },
   {
    "gid": "sv38172",
