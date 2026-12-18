@@ -1,6 +1,31 @@
 {
  "items": [
   {
+   "title": "ＳＶリーグ ヴォレアスＶＳイエロースターズ きょうから北海道ダービー",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSFhPdThWa0xyWEdETi0ySkJNOVo4VnAwM0otaFQ1UVVoMTdCdVFFYVFJSGdoWWZxckd2NlhzT01LY0tNSElEYmRUSExZUGlYZTMtN2lvdzdIZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "lang": "ja",
+   "time": "12/19 05:00",
+   "ts": 1797624000.0,
+   "teams": [
+    "보레아스",
+    "홋카이도YS"
+   ],
+   "title_kr": "SV리그 보레아스 VS 홋카이도YS 오늘부터 홋카이도 더비"
+  },
+  {
+   "title": "イエスタ・張 古巣打ち抜く バレーきょうから北海道ダービー 7季所属ヴォレアスから移籍 知り尽くした「特別な相手」",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52cE5VaEs4RnQ3SHN5QjlVTnpJREFZNEgwdHIyTWJqMk9uX1RJOEZMUVlkOGdobE9OVVJXdXRqMWFsRzhPandMdEdzamZCaXo2UkpxOUtvTEluZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "lang": "ja",
+   "time": "12/19 05:00",
+   "ts": 1797624000.0,
+   "teams": [
+    "보레아스"
+   ],
+   "title_kr": "예스타 · 장 고소 펀치 배구 오늘부터 홋카이도 더비 7 계 소속 보레아스에서 이적"
+  },
+  {
    "title": "2026-27 大同生命SV.LEAGUE MEN レギュラーシーズン 第8節 vs.広島サンダーズ戦｜マッチデープログラム",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41T1RUNGJNQzZZMmU4bkQzTF9aODIwcTZlOWVudHRVUEhhZTQ5TjlfNVAwU1FFNHBWci04Q3RDWndSV05jenowcldlU2p0ejRkUEpRUFZTUUxLWjVmcnZ3bG1Zd2h0Zw?oc=5",
    "source": "大阪ブルテオン",
@@ -23,7 +48,7 @@
    "title_kr": "히메지가 군마를 깨는/SV리그"
   },
   {
-   "title": "SVリーグ 19日から北海道ダービー ヴォレアスとイエスタが火花散らす",
+   "title": "バレーボールSVリーグ 19日から北海道ダービー ヴォレアスとイエスタ激突へ",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nR2swZTRDdXV2WE9wZmVFTVI3aGlESzkxV3ZaX04tbjg2YVN6M0lXbS1oZHd2VW02WUx2UTZoUHNJUkNESUI1Y3BhWktIM2R0RDBjb1hSVF9rdw?oc=5",
    "source": "北海道新聞デジタル",
    "lang": "ja",
@@ -32,7 +57,7 @@
    "teams": [
     "보레아스"
    ],
-   "title_kr": "SV리그 19일부터 홋카이도 더비 보레아스와 예스타가 불꽃 흩어진다"
+   "title_kr": "배구SV리그 19일부터 홋카이도 더비 보레아스와 예스타 격돌에"
   },
   {
    "title": "19、20日にバレーボールの北海道ダービー イエスタのエース張育陞選手 「特別な相手」古巣ヴォレアスからの勝利誓う",
@@ -69,6 +94,18 @@
     "도쿄GB"
    ],
    "title_kr": "도쿄GB의 이스라엘인 OH마크 루라가 부상 오른쪽 제5손가락 기절골두부 골절과 진단"
+  },
+  {
+   "title": "東京GBのイスラエル人OHマーク・ルラが負傷 右第5指基節骨頭部骨折と診断（バレーボールキング）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTDVBMUYtSDVYMFJxa192Rm9pYlcxVG1URnZ4UnZJc1ZiSE1idHBobWdBd3FaUE1FQlpKaGtTeFAtVko5d2lHeVY2SUhQLXQ2czVmeTFuYzM4LURPSV92cDFYTmxJN1hCNHpGSndmOGJmRVJWeHlVSk5TRU5aY28?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/18 21:33",
+   "ts": 1797597180.0,
+   "teams": [
+    "도쿄GB"
+   ],
+   "title_kr": "도쿄GB의 이스라엘 인 OH 마크 루라가 부상 오른쪽 제 5 손가락 기절 골두부 골절과 진단 (배구 킹)"
   },
   {
    "title": "ヴォレアスとイエスタが歴史的〝北海道ダービー〟へ最終調整 赤と黄色の情熱が旭川で激突",
