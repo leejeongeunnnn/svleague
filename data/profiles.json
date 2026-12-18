@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 08:43",
+ "updated_at": "2026-12-19 08:48",
  "source": "SV리그 공식 사이트 선수 명단",
  "coaches": {
   "보레아스": {
@@ -4319,6 +4319,47 @@
       "srv": 3.9,
       "rcv": 41.4,
       "pts": 65
+     }
+    ]
+   },
+   {
+    "code": "1412",
+    "no": 2,
+    "name": "髙橋 健太郎",
+    "roman": "Takahashi Kentaro",
+    "pos": "MB",
+    "img": null,
+    "birth": "1995-02-08",
+    "age": 31,
+    "height": 202,
+    "reach": null,
+    "nation": "日本",
+    "hometown": "山形県",
+    "school": "筑波大学",
+    "career": [
+     {
+      "season": "2025-26 大同生命SV.LEAGUE MEN",
+      "team": "ジェイテクトSTINGS愛知",
+      "g": 28,
+      "s": 92,
+      "atk": 56.1,
+      "blk": 0.54,
+      "ace": 2,
+      "srv": 8.0,
+      "rcv": 31.8,
+      "pts": 162
+     },
+     {
+      "season": "2024-25 大同生命SV.LEAGUE MEN",
+      "team": "ジェイテクトSTINGS愛知",
+      "g": 33,
+      "s": 104,
+      "atk": 57.1,
+      "blk": 0.5,
+      "ace": 2,
+      "srv": 5.0,
+      "rcv": 29.7,
+      "pts": 183
      }
     ]
    },
