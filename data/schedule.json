@@ -2802,11 +2802,22 @@
    "home": "보레아스",
    "away": "홋카이도YS",
    "venue": "릭&수 아사히카와 체육관",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "2세트 종료 · 3세트 준비",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38052/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38052"
+   "sets": [
+    [
+     25,
+     15
+    ],
+    [
+     25,
+     20
+    ]
+   ],
+   "sh": 2,
+   "sa": 0
   },
   {
    "gid": "sv38054",
@@ -2817,11 +2828,22 @@
    "home": "도쿄GB",
    "away": "산토리",
    "venue": "요요기 제2체육관",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "2세트 진행 중",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38054/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38054"
+   "sets": [
+    [
+     21,
+     25
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "sh": 0,
+   "sa": 1
   },
   {
    "gid": "sv38056",
@@ -2832,11 +2854,18 @@
    "home": "마쓰모토",
    "away": "사카이",
    "venue": "에어워터 아레나 마쓰모토",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "1세트 종료 · 2세트 준비",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38056/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38056"
+   "sets": [
+    [
+     25,
+     27
+    ]
+   ],
+   "sh": 0,
+   "sa": 1
   },
   {
    "gid": "sv38058",
@@ -2847,11 +2876,22 @@
    "home": "스팅스아이치",
    "away": "WD나고야",
    "venue": "오카자키 중앙공원 체육관",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "2세트 진행 중",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38058/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38058"
+   "sets": [
+    [
+     25,
+     19
+    ],
+    [
+     4,
+     8
+    ]
+   ],
+   "sh": 1,
+   "sa": 0
   },
   {
    "gid": "sv38060",
@@ -2862,11 +2902,22 @@
    "home": "오사카B",
    "away": "히로시마",
    "venue": "오키니 아레나 마이시마",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "2세트 진행 중",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38060/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38060"
+   "sets": [
+    [
+     25,
+     20
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "sh": 1,
+   "sa": 0
   },
   {
    "gid": "sv38062",
