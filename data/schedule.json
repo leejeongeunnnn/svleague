@@ -2802,8 +2802,8 @@
    "home": "보레아스",
    "away": "홋카이도YS",
    "venue": "릭&수 아사히카와 체육관",
-   "state": "live",
-   "status": "2세트 종료 · 3세트 준비",
+   "state": "final",
+   "status": "경기 종료",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38052/",
    "sets": [
@@ -2814,9 +2814,13 @@
     [
      25,
      20
+    ],
+    [
+     25,
+     17
     ]
    ],
-   "sh": 2,
+   "sh": 3,
    "sa": 0
   },
   {
@@ -2828,8 +2832,8 @@
    "home": "도쿄GB",
    "away": "산토리",
    "venue": "요요기 제2체육관",
-   "state": "live",
-   "status": "2세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38054/",
    "sets": [
@@ -2838,12 +2842,24 @@
      25
     ],
     [
-     1,
-     2
+     25,
+     18
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     11,
+     15
     ]
    ],
-   "sh": 0,
-   "sa": 1
+   "sh": 2,
+   "sa": 3
   },
   {
    "gid": "sv38056",
@@ -2854,18 +2870,30 @@
    "home": "마쓰모토",
    "away": "사카이",
    "venue": "에어워터 아레나 마쓰모토",
-   "state": "live",
-   "status": "1세트 종료 · 2세트 준비",
+   "state": "final",
+   "status": "경기 종료",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38056/",
    "sets": [
     [
      25,
      27
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     22,
+     25
     ]
    ],
-   "sh": 0,
-   "sa": 1
+   "sh": 1,
+   "sa": 3
   },
   {
    "gid": "sv38058",
@@ -2876,8 +2904,8 @@
    "home": "스팅스아이치",
    "away": "WD나고야",
    "venue": "오카자키 중앙공원 체육관",
-   "state": "live",
-   "status": "2세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38058/",
    "sets": [
@@ -2886,12 +2914,20 @@
      19
     ],
     [
-     4,
-     8
+     20,
+     25
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     22,
+     25
     ]
    ],
    "sh": 1,
-   "sa": 0
+   "sa": 3
   },
   {
    "gid": "sv38060",
@@ -2902,8 +2938,8 @@
    "home": "오사카B",
    "away": "히로시마",
    "venue": "오키니 아레나 마이시마",
-   "state": "live",
-   "status": "2세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38060/",
    "sets": [
@@ -2912,11 +2948,15 @@
      20
     ],
     [
-     7,
-     7
+     25,
+     20
+    ],
+    [
+     25,
+     22
     ]
    ],
-   "sh": 1,
+   "sh": 3,
    "sa": 0
   },
   {
