@@ -2968,11 +2968,30 @@
    "home": "가고시마",
    "away": "도레이",
    "venue": "F아레나 이치키쿠시키노",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "4세트 진행 중",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38062/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38062"
+   "sets": [
+    [
+     21,
+     25
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "sh": 2,
+   "sa": 1
   },
   {
    "gid": "sv38057",
