@@ -1,6 +1,57 @@
 {
  "items": [
   {
+   "title": "ハイライト|大同生命SVリーグ 2026-27 男子 第8節 フラーゴラッド鹿児島 vs. 東レアローズ静岡(12/19)",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eTNlTmZOZmlXRHpSUGNiLTlPV2NwLThQa21jMnFzdEZKc0pRdHR3SFRlaUdvbmJqeENrZlRUNzJBTVRmeE1uMjhGRDl4MXNwYzU4amRUb2dCNTIz?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/20 02:17",
+   "ts": 1797700650.0,
+   "teams": [
+    "가고시마",
+    "도레이"
+   ],
+   "title_kr": "하이라이트|다이도생명SV리그 2026-27 남자 제8절 가고시마 vs. 도레이 (12/19)"
+  },
+  {
+   "title": "ハイライト|大同生命SVリーグ 2026-27 女子 西地区 第9節 東レアローズ滋賀 vs. PFUブルーキャッツ石川かほく(12/19)",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12VHZuU0F0TzhQNGR4dGItcnRENFYyOVNwQTJua2JFS0hVdGpwLVlQM25iVWRhVEpSU2ExSGEzZjBxdTZodlFRbEdoc1B1N0g0eHRUY2o4MXhTX3hS?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/20 01:22",
+   "ts": 1797697373.0,
+   "teams": [
+    "도레이"
+   ],
+   "title_kr": "하이라이트 | 다이도생명 SV리그 2026-27 여자 서쪽 지구 제 9절 도레이 시가 vs. PFU 블루 고양이 이시카와 카호쿠 (12/19)"
+  },
+  {
+   "title": "【バレー】愛知ダービーはWD名古屋、北海道ダービーはヴォレアスに軍配 SV男子（バレーボールマガジン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnY0xEVm9Gck5ZS3owLVM0VF81S01nOTBGMlQ4RlUxZ0RHM3FkRlkwZXlyb0dyRzNlU0pJaktuTlE0Q3dNR2x6Sm5Yb0lUZ3VBUWRFNm4zR1NFT1V5TWVmeWVHa0hFSjR5ajhrWmhtdmpyUFZWaXROcUlwY3hBS28?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/20 00:55",
+   "ts": 1797695711.0,
+   "teams": [
+    "WD나고야",
+    "보레아스"
+   ],
+   "title_kr": "【배구】 아이치 더비는 WD 나고야 , 홋카이도 더비는 보레아스 에 군배 SV 남자(배구 매거진)"
+  },
+  {
+   "title": "ジェイテクトSTINGS愛知 vs. ウルフドッグス名古屋(12/19) 男子 第8節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NREdpbDk0UHdkSDZvdlQ2ZGs2RFVjVG5mODhJUENDbWpFZlQza2ZFcE11NEcyUzRobWwzbVc2VV9IU0VyZ2dnel9QQkJoQURUNjhlNWROYkZDMTdDVlpIcHRaVl9aNU9PQXViZlMtOXRhQQ?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/19 23:54",
+   "ts": 1797692046.0,
+   "teams": [
+    "스팅스아이치",
+    "WD나고야"
+   ],
+   "title_kr": "스팅스아이치 vs. WD나고야 (12/19) 남자 제8절【다이도생명SV리그 2026-27】"
+  },
+  {
    "title": "ハイライト|【GOLDEN LIVE】大同生命SVリーグ 2026-27 男子 第8節 東京グレートベアーズ vs. サントリーサンバーズ大阪(12/19) - SVリーグ 男子 - 第8節 (スポーツ) | 無料動画・見逃し配信を見るなら",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zY1N1aGtmNm40d3NpZXlSTFZmNFlGYVhoMjRwOTEtb05MUFc0OEpSQWxDV3VmNzZYSEhIWjk5cEg4NmVnaGNQbkZrUHVneXhzR0dDbEFfMHNDRDk0?oc=5",
    "source": "ABEMA",
@@ -25,19 +76,6 @@
     "히로시마"
    ],
    "title_kr": "하이라이트 | 다이도생명 SV리그 2026-27 남자 제8절 오사카B vs. 히로시마 (12/19)"
-  },
-  {
-   "title": "ハイライト|大同生命SVリーグ 2026-27 男子 第8節 信州松本トライデンツ vs. 日本製鉄堺ブレイザーズ(12/19)",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PbzVzakdoWDUxVXdSTXFnZVMybHVmTGZfS0pSZGkyMEJqUklrSzNRR2JhN2ctc09ubUk3QUNreEZ4dlJDaGw5YldRUi15TVhRWTctQlZWRFEyc0Fn?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "12/19 23:14",
-   "ts": 1797689682.0,
-   "teams": [
-    "마쓰모토",
-    "사카이"
-   ],
-   "title_kr": "하이라이트|다이도생명SV리그 2026-27 남자 제8절 마츠모토 vs. 사카이 (12/19)"
   },
   {
    "title": "ハイライト|大同生命SVリーグ 2026-27 男子 第8節 ヴォレアス北海道 vs. 北海道イエロースターズ(12/19)",
@@ -91,19 +129,6 @@
    "title_kr": "굴지의 리베로, 현지 승리를 지키는 보레아스 외사키 선수 첫 「홋카이도 더비」"
   },
   {
-   "title": "フラーゴラッド鹿児島 vs. 東レアローズ静岡(12/19) 男子 第8節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0Y0pGM2ZPSkdneVdBUGVyVDlTZnR3TWpONU9aVUJ1ZURGcXROTWd3MUhwTUlMUWh4SVNvam93aUhhVUhMempmSmNyYThJelc3TV9YTlJVZHNnWHIzelMxazNJYkZwaU5NYzVwNmxFcHQ1Zw?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "12/19 21:32",
-   "ts": 1797683570.0,
-   "teams": [
-    "가고시마",
-    "도레이"
-   ],
-   "title_kr": "가고시마 vs. 도레이 (12/19) 남자 제8절【다이도생명SV리그 2026-27】"
-  },
-  {
    "title": "北海道YSアカデミーが後期短期クリニックを開催！ 来年2月～3月に6回実施",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuOGhwS1RiT1pLVHotS05HSzhZeWZONWJiNUN1RW1KVGdYaVRQRE5tWHM5TmkyUldELUYtZThmMVRjMV9kZmtqbEpOOUE3enBkMUdv?oc=5",
    "source": "バレーボールキング",
@@ -114,18 +139,6 @@
     "홋카이도YS"
    ],
    "title_kr": "홋카이도YS 아카데미가 후기 단기 클리닉을 개최! 내년 2월~3월에 6회 실시"
-  },
-  {
-   "title": "北海道YSアカデミーが後期短期クリニックを開催！ 来年2月～3月に6回実施（バレーボールキング）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05V2h5SFJXU2hUU3BuZWtQdXNmOFBpZmdsNUM3Zm01d2J4MjR6SHJsRENjaTJWRHNMaEdBVmhtNnN0TVl6RE9BYnBndUdfQjYzbnJWeVFvZk5CMkVOLW1ZNjA1ckY3dUN0cDgyR0VvU0tmeDkyOWtyOWdpUDdkS1E?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/19 21:17",
-   "ts": 1797682625.0,
-   "teams": [
-    "홋카이도YS"
-   ],
-   "title_kr": "홋카이도YS 아카데미가 후기 단기 클리닉을 개최! 내년 2월~3월에 6회 실시(배구 킹)"
   },
   {
    "title": "初の「北海道ダービー」旭川VS札幌にファン白熱 バレーボールSVリーグ",
@@ -230,16 +243,6 @@
    "ts": 1797673856.0,
    "teams": [],
    "title_kr": "SV리그 나고야가 J아이지 물러나는 배구(공동통신)"
-  },
-  {
-   "title": "A帳票 | SV.LEAGUE",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kaFFyRTJrbDM5cVc0N0FFaDR5V05vT1dFN2FnOFRERE5zdm5lZVBENG1ZT2FObmFBLVZ3dVJjVEFvTWFwVkRBMzYwLXNtUWlSczB2QW1hZkVEclJVTHpnaXFB?oc=5",
-   "source": "svleague.jp",
-   "lang": "ja",
-   "time": "12/19 18:48",
-   "ts": 1797673680.0,
-   "teams": [],
-   "title_kr": "A장표 | SV리그"
   },
   {
    "title": "初の北海道ダービー ヴォレアス制し5連勝 イエスタに3-0 SVリーグ",
@@ -382,18 +385,6 @@
    "title_kr": "내년 1월 개최의 도쿄GB 홈 게임에 삼둥이 퍼포머의 사토 삼형제가 출연"
   },
   {
-   "title": "来年1月開催の東京GBホームゲームに三つ子パフォーマーの佐藤三兄弟が出演（バレーボールキング）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xa212OTNKUU1KaTNndHc3UV9kbEdyZ3VjdjFOd1VmZ2xfQ1RESlNlaU9lWVZTS2hSWEFrOHQ5a053NncyUEFMVXM3QUUzcWp4dlFHcnZZdDByMjhqT2VqWE9rYXpGbnByNHc5cnlLZUU0dk1GS2xqWWpRTEwybm8?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/18 21:50",
-   "ts": 1797598200.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "내년 1월 개최의 도쿄GB 홈 게임에 삼둥이 퍼포머의 사토 삼 형제가 출연 (바구니 킹)"
-  },
-  {
    "title": "東京GBのイスラエル人OHマーク・ルラが負傷 右第5指基節骨頭部骨折と診断",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hOTZyMTdkeDliT0NtWnNhOUtuUWFDN1pWQ2p3WlU3b2xYNHZxdzJybDRyV2xxU0c0TEJUYWkya25HMWdTbTN3b1l2ZmRoVm1CNW5n?oc=5",
    "source": "バレーボールキング",
@@ -404,30 +395,6 @@
     "도쿄GB"
    ],
    "title_kr": "도쿄GB의 이스라엘인 OH마크 루라가 부상 오른쪽 제5손가락 기절골두부 골절과 진단"
-  },
-  {
-   "title": "東京GBのイスラエル人OHマーク・ルラが負傷 右第5指基節骨頭部骨折と診断（バレーボールキング）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTDVBMUYtSDVYMFJxa192Rm9pYlcxVG1URnZ4UnZJc1ZiSE1idHBobWdBd3FaUE1FQlpKaGtTeFAtVko5d2lHeVY2SUhQLXQ2czVmeTFuYzM4LURPSV92cDFYTmxJN1hCNHpGSndmOGJmRVJWeHlVSk5TRU5aY28?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/18 21:33",
-   "ts": 1797597180.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "도쿄GB의 이스라엘 OH 마크 루라가 부상 오른쪽 제 5 손가락 기절 골두부 골절과 진단 (배구 킹)"
-  },
-  {
-   "title": "ヴォレアスとイエスタが歴史的〝北海道ダービー〟へ最終調整 赤と黄色の情熱が旭川で激突",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVlGMTRzMnZwNmlVWWhSWFVlbzFZbFc1TWtlLU5VUlVULVY1RTlaNUlrYWdZYzBxQzFSZ0pCS3BJRGQ0TzBQdTRKYUNadmR0d1FUWnF5LURWVnJXVFRtU1l6bG15RUJoOEMwMUhVakJoUkJ0dHBHQjBXWFlVUmxQOHJnaE5kSm9oaUthNlMybjZ4Ym9pWGVVeUVpdUF0UGdxQkpQWnl1bkF1TndyOXZEYTJVQmpyUzA3c1VMZw?oc=5",
-   "source": "道新スポーツ",
-   "lang": "ja",
-   "time": "12/18 21:25",
-   "ts": 1797596712.0,
-   "teams": [
-    "보레아스"
-   ],
-   "title_kr": "보레아스와 예스타가 역사적 '홋카이도 더비'로 최종 조정 붉은색과 노란색의 열정이 아사히카와에서 격돌"
   },
   {
    "title": "2026-27 大同生命SV.LEAGUE MEN レギュラーシーズン 第14節 vs.日本製鉄堺ブレイザーズ戦｜ホームゲーム詳細",
@@ -455,6 +422,18 @@
    "title_kr": "【사진】배구 SV 남자 가고시마 19일부터 홈에서 도레이 전 끈기로 본거지 연승을"
   },
   {
+   "title": "ヴォレアスとイエスタが歴史的〝北海道ダービー〟へ最終調整 赤と黄色の情熱が旭川で激突",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44UmFnWmhDbENBbFJDRWtXdU1GRjI1UUJuTGdIeUVWU0ViYUk4ODJENHp6S19ub1loQnZ0WDRwdzV1Zk11ZFRIdWNQNGFCMDg3MjBQMHIwTWQybE96Vm9RZEZR?oc=5",
+   "source": "道新スポーツ",
+   "lang": "ja",
+   "time": "12/18 19:37",
+   "ts": 1797590251.0,
+   "teams": [
+    "보레아스"
+   ],
+   "title_kr": "보레아스와 예스타가 역사적 '홋카이도 더비'로 최종 조정 붉은색과 노란색의 열정이 아사히카와에서 격돌"
+  },
+  {
    "title": "水町泰杜vs.宮浦健人、コート外でも火花を散らす2人のキャプテン。SVリーグ オールスターゲームズ「チーム分けドラフト会議」のみどころ",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4b2lrTVRZWkJtOTFLNnFrXzE3MFpWN01wVUN2QnRPZ05mTmdydENlZ1RISlNmQzFVOWJOYVI4cU0ycEp3NDZwMGk0RmRUV1BROFBWNGtwdjdCd1FVSVNYZmo3MG95VFVCczgxZFF3?oc=5",
    "source": "J SPORTSコラム＆ニュース",
@@ -475,6 +454,30 @@
     "홋카이도YS"
    ],
    "title_kr": "【홋카이도 더비 매치】 홋카이도YS 캡틴 야마다 고타 장위성(장 유센) 더비 매치에 결의"
+  },
+  {
+   "title": "【北海道ダービーマッチ】ヴォレアス北海道 キャプテン外崎航平 三好佳介 ダービーへの思いを語る",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aUWN2MVFCUW51cU8wVmFTdnY4cWFXMXBaSDRPOExpYVZzakFhM1V2WU4wdFpkdXNlZzBCTFc5aEQ5cW1Cb1FLaHhkaXhRNURoRWYwTmZjdU9udFBkcnVFd3Y0c1owQUFRcnd0Rmtn?oc=5",
+   "source": "au Webポータル",
+   "lang": "ja",
+   "time": "12/18 19:00",
+   "ts": 1797588019.0,
+   "teams": [
+    "보레아스"
+   ],
+   "title_kr": "【홋카이도 더비 매치】 보레아스 캡틴 도노자키 고헤이 미요시 게이스케 더비에 대한 생각을 말한다"
+  },
+  {
+   "title": "【北海道ダービーマッチ】北海道イエロースターズ 上杉徹HC 意気込み語る",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DQ1hmWXNlNFYxcjdrTjRUVmpYOTVwRmQxNnR6V1pLajV2ZHpfNkNwMHdIZjByUTNRLWdEYzhla1cyVnVJd2F2VkZZdkhrdXlpNnZDdnhENWhYZXMxQmNxVlZGUGswMVRTYUVuM21R?oc=5",
+   "source": "au Webポータル",
+   "lang": "ja",
+   "time": "12/18 18:26",
+   "ts": 1797585987.0,
+   "teams": [
+    "홋카이도YS"
+   ],
+   "title_kr": "【홋카이도 더비 매치】 홋카이도YS 우에스기 도루HC"
   }
  ]
 }
