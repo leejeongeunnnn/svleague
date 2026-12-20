@@ -3156,11 +3156,18 @@
    "home": "오사카B",
    "away": "히로시마",
    "venue": "오키니 아레나 마이시마",
-   "state": "scheduled",
-   "status": "",
+   "state": "live",
+   "status": "1세트 진행 중",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38061/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38061"
+   "sets": [
+    [
+     0,
+     4
+    ]
+   ],
+   "sh": 0,
+   "sa": 0
   },
   {
    "gid": "sv38072",
