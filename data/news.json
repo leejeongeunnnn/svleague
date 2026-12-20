@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "東レアローズ滋賀 vs. PFUブルーキャッツ石川かほく(12/20) 女子 西地区 第9節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdkphb1BDRk9yZFNlSGlFSGJ6Qm9LMmVuUWxpWFU2eEhwZUltRmZQQjRRN1dqZVBXWmtwX19CYzhSSUNCU05qa3RNc1FfeEN6dFUwSnliOThUVGxqNUtWend6MDVCUW5oMkw0NmNGaTEwQQ?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/20 23:29",
+   "ts": 1797776980.0,
+   "teams": [
+    "도레이"
+   ],
+   "title_kr": "도레이 시가 vs. PFU 블루캣츠 이시카와 카호쿠(12/20) 여자 니시 지구 제9절[다이도생명 SV리그 2026-27]"
+  },
+  {
    "title": "ＳＶリーグ男子フラーゴラッド鹿児島、ホームで連敗 東レ静岡に0－3 若手セッター、成長期待",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iaTMyRVhNaVoxOW4yVEticFRGZmt1NmxIaDFIWEtnUVZZMUpQX0FiSVVtZXJHellGR19rNnVrd0tDTjZqSHVQVFVVSEE2N0NfcTg4SXBaZXNCN0gzNnpmRjJn?oc=5",
    "source": "南日本新聞",
@@ -10,7 +22,8 @@
    "teams": [
     "가고시마",
     "도레이"
-   ]
+   ],
+   "title_kr": "SV리그 남자 가고시마 , 홈에서 연패 도레이 에 0-3 젊은 세터, 성장 기대"
   },
   {
    "title": "【バレー】「北海道ダービー」第２戦はヴォレアスが勝利 SVリーグ参入後クラブ最長の６連勝",
@@ -21,7 +34,8 @@
    "ts": 1797772020.0,
    "teams": [
     "보레아스"
-   ]
+   ],
+   "title_kr": "【배구】「홋카이도 더비」제2전은 보레아스가 승리 SV리그 참가 후 클럽 최장의 6연승"
   },
   {
    "title": "大阪ブルテオン vs. 広島サンダーズ(12/20) 男子 第8節【大同生命SVリーグ 2026-27】",
@@ -33,7 +47,20 @@
    "teams": [
     "오사카B",
     "히로시마"
-   ]
+   ],
+   "title_kr": "오사카B vs. 히로시마 (12/20) 남자 제8절【다이도생명SV리그 2026-27】"
+  },
+  {
+   "title": "バレー、大阪Ｂが１３勝目 ＳＶリーグ",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02bVBORmVFMHdUNW9BSjNKRkxXRF91Nlo4VjFQbTNab21QUExkaUJMS1BVNEZHYlNTYU9uN00wWEpmT2pNVXVlOV9abW92dlJk?oc=5",
+   "source": "日本海新聞",
+   "lang": "ja",
+   "time": "12/20 21:06",
+   "ts": 1797768391.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "배구, 오사카B 13승 SV리그"
   },
   {
    "title": "バレー、大阪Bが13勝目 SVリーグ",
@@ -44,7 +71,8 @@
    "ts": 1797768390.0,
    "teams": [
     "오사카B"
-   ]
+   ],
+   "title_kr": "배구, 오사카B 13승 SV리그"
   },
   {
    "title": "バレー、大阪Bが13勝目 SVリーグ（共同通信）",
@@ -55,7 +83,8 @@
    "ts": 1797768390.0,
    "teams": [
     "오사카B"
-   ]
+   ],
+   "title_kr": "배구, 오사카B가 13승째 SV리그(공동통신)"
   },
   {
    "title": "“ギリ日本人”のアラインです…東レアローズ静岡・デアルマス アラインが語るキオクとミライ【TOBI»RUSH】",
@@ -66,7 +95,8 @@
    "ts": 1797757200.0,
    "teams": [
     "도레이"
-   ]
+   ],
+   "title_kr": "\"길리 일본인\"의 정렬입니다 ... 도레이 · 데 알마스 정렬이 말하는 키오쿠와 미라이 [TOBI»RUSH]"
   },
   {
    "title": "信州松本トライデンツ､新日鉄堺に脱帽 ストレート負けで今季2度目の4連敗【SVリーグ】",
@@ -77,7 +107,8 @@
    "ts": 1797756720.0,
    "teams": [
     "마쓰모토"
-   ]
+   ],
+   "title_kr": "마츠모토 , 신일철 사카이에 탈모 스트레이트 패배로 이번 시즌 2번째의 4연패【SV리그】"
   },
   {
    "title": "【速報】ＳＶリーグ男子フラーゴラッド鹿児島、ホームで連敗 東レ静岡に０―３（南日本新聞）",
@@ -164,7 +195,8 @@
    "teams": [
     "보레아스",
     "홋카이도YS"
-   ]
+   ],
+   "title_kr": "【배구SV리그】 보레아스 가 홋카이도YS와의 홋카이도 더비 초전을 스트레이트 승리"
   },
   {
    "title": "【ヴォレアス北海道】イエロースターズとの北海道ダービー初戦をストレート勝ち 外崎「取るべき時に点を取る」 3ブロックのセッター山岸「びっくりしています」",
@@ -203,32 +235,6 @@
     "보레아스"
    ],
    "title_kr": "SV리그 보레아스 첫 전제 첫 홋카이도 더비 / 홋카이도"
-  },
-  {
-   "title": "ハイライト|大同生命SVリーグ 2026-27 男子 第8節 フラーゴラッド鹿児島 vs. 東レアローズ静岡(12/19)",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02eTNlTmZOZmlXRHpSUGNiLTlPV2NwLThQa21jMnFzdEZKc0pRdHR3SFRlaUdvbmJqeENrZlRUNzJBTVRmeE1uMjhGRDl4MXNwYzU4amRUb2dCNTIz?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "12/20 02:17",
-   "ts": 1797700650.0,
-   "teams": [
-    "가고시마",
-    "도레이"
-   ],
-   "title_kr": "하이라이트|다이도생명SV리그 2026-27 남자 제8절 가고시마 vs. 도레이 (12/19)"
-  },
-  {
-   "title": "【画像】フルセットの激闘！ 東レ静岡がF鹿児島とのアウェー戦を制す【大同生命SVリーグ男子第8節GAME1】",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92RVhYR2RRVWxKcHRSdlduVWtjT3dHQlU4YmZ1NTFkeFprN1VCeUZ4RVRNekE0UXFETnh5VkpBbEFyMkRSdlM5MXh3QzRYeDVSZXBETGVmSy1NS0tURDZCSExTM0Rvdmh0bEdKLWxBdzZrWlhaY3VyNU9qLTg?oc=5",
-   "source": "ライブドアニュース",
-   "lang": "ja",
-   "time": "12/20 02:05",
-   "ts": 1797699933.0,
-   "teams": [
-    "도레이",
-    "가고시마"
-   ],
-   "title_kr": "【이미지】풀세트의 격투! 도레이가 가고시마와의 어웨이전을 억제한다"
   },
   {
    "title": "ハイライト|大同生命SVリーグ 2026-27 女子 西地区 第9節 東レアローズ滋賀 vs. PFUブルーキャッツ石川かほく(12/19)",
@@ -399,7 +405,8 @@
    "lang": "ja",
    "time": "12/19 18:57",
    "ts": 1797674223.0,
-   "teams": []
+   "teams": [],
+   "title_kr": "나고야가 J아이치를 물리친다/SV리그"
   },
   {
    "title": "SVリーグ名古屋がJ愛知退ける バレーボール",
@@ -464,7 +471,8 @@
    "lang": "ja",
    "time": "12/19 15:01",
    "ts": 1797660102.0,
-   "teams": []
+   "teams": [],
+   "title_kr": "신에이스 히로타 아이가 되돌아 보는 세계에서의 경험 「자신의 플레이가......」 성장의 열쇠에 꼽는 “사고방식”이란?"
   },
   {
    "title": "【卓球】張本美和がバレーボール打つレアな姿を披露 SVリーグ・川崎で始球式務め、会場大盛り上がり 選手らと集合写真も笑顔で撮影（2026年12月18日掲載）",
