@@ -3156,17 +3156,25 @@
    "home": "오사카B",
    "away": "히로시마",
    "venue": "오키니 아레나 마이시마",
-   "state": "live",
-   "status": "1세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 8,
    "url": "https://www.svleague.jp/match/detail/38061/",
    "sets": [
     [
-     0,
-     4
+     25,
+     22
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     18
     ]
    ],
-   "sh": 0,
+   "sh": 3,
    "sa": 0
   },
   {
