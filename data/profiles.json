@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 09:37",
+ "updated_at": "2026-12-24 09:33",
  "source": "SV리그 공식 사이트 선수 명단",
  "coaches": {
   "보레아스": {
@@ -2025,7 +2025,7 @@
     "pos": "MB",
     "img": "data/photos/5594.webp",
     "birth": "1995-12-24",
-    "age": 30,
+    "age": 31,
     "height": 204,
     "reach": null,
     "nation": "スロベニア",
@@ -4719,7 +4719,7 @@
     "pos": "OH",
     "img": "data/photos/4979.webp",
     "birth": "2001-12-24",
-    "age": 24,
+    "age": 25,
     "height": 192,
     "reach": null,
     "nation": "日本",
