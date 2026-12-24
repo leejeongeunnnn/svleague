@@ -1,14 +1,103 @@
 {
  "items": [
   {
-   "title": "首位争いは2ゲーム差に4チームがひしめく混戦。SVリーグ 男子第9節のみどころ（J SPORTS）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oZUgtVlBrMGttWF9DY1RBSzJ4dG90eUN2ZjVNZkpYSkJWbGlQbXMtcVlCSXlvVEdPUHM0ZDFtOVBWcXd6Q0F5VGs0ZkR1WFppQ1VjNUtSeXRnLXV3aWQ5NWlwN0hGRm1vTVJjTkpsT3BFWmVFYmlvVHZLVFR6LVk?oc=5",
+   "title": "【バレー】サントリー・柏田樹「東京GBのサーブ＆ブロックに苦しめられた」 SV男子会見（バレーボールマガジン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmaFBJNWR2OG9lYUVTRUR5Wk1SSjFicTY0LWV5TzRRWjZlSTlXS19TaHVhb2RuNHQ5OFVnRDVjdEdTa1VWMlhJWUUtTFQ1MGVzQkdhNEFlQU5NTkZBRlVTSGNlWG5RY1U2STNQemZ3bS1pLXp0di1zY0dWRElFcDg?oc=5",
    "source": "Yahoo!ニュース",
    "lang": "ja",
-   "time": "12/24 16:20",
-   "ts": 1798096802.0,
-   "teams": [],
-   "title_kr": "선두 다툼은 2게임 차이에 4팀이 북적거리는 혼전. SV리그 남자 제9절의 볼거리(J SPORTS)"
+   "time": "12/25 00:11",
+   "ts": 1798125078.0,
+   "teams": [
+    "산토리",
+    "도쿄GB"
+   ],
+   "title_kr": "【배구】산토리 ・가시와다 다츠키 “도쿄GB의 서브 & 블록에 시달렸다” SV남자 회견(배구 매거진)"
+  },
+  {
+   "title": "【バレー】東京GB・柳田将洋「サーブの効果が高くサントリーに思うような攻撃をさせなかった」 SV男子会見",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3dnIwTUFrY3pJMWZlUExfT203alFsN1NRd2lOMHZaTHduNl95alhGMFpXNGtZbWYwNXNoaVcxaEVzRGxPWUdPU3ZoeFlabUdUNDlLMU5nUW9BT2dxaHlESWdEbE95ellkWW9IRU5SSzJrRWFiR25mMm9scV9UQzA?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/24 23:52",
+   "ts": 1798123942.0,
+   "teams": [
+    "도쿄GB",
+    "산토리"
+   ],
+   "title_kr": "【배구】 도쿄GB ・야나기다 마사히로 「서브의 효과가 높고 산토리 에 생각하는 공격을 시키지 않았다」 SV 남자 회견"
+  },
+  {
+   "title": "北海道YSの吉村颯太が、腰の症状悪化のため当面はリハビリに専念",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qcVFzNkFILTJMb3k0UkNNcGhhYWF1Um83dkZJQmNEU3ZNdEI1WWlRSkJNVi1tMUljRlIwakFBa1JjWXRuYnlMTEltQmlmYWV0UGVV?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/24 21:57",
+   "ts": 1798117063.0,
+   "teams": [
+    "홋카이도YS"
+   ],
+   "title_kr": "홋카이도YS의 요시무라 소타가, 허리의 증상 악화 때문에 당면은 재활에 전념"
+  },
+  {
+   "title": "北海道YSの吉村颯太が、腰の症状悪化のため当面はリハビリに専念（バレーボールキング）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdm9pbk1NaDc4MlJaSWlRUHBkNk9ibHZvNE52NnZvQV9BNmFwY004WFVsQ2d2QXp1VzdFSWtZcXNOYjNEb1dfdjY1dmdkNm1nVWRFVDQ4amVhaTNSaEhqdUhvaVpBZUR2VW5iUmNxX1pLZlUwd292YWJqM01mZWc?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/24 21:57",
+   "ts": 1798117063.0,
+   "teams": [
+    "홋카이도YS"
+   ],
+   "title_kr": "홋카이도YS의 요시무라 소타가, 허리의 증상 악화 때문에 당면은 재활에 전념(배구 킹)"
+  },
+  {
+   "title": "STINGS愛知がトリー・デファルコの手術実施を報告… 現時点で完治時期などの詳細は不明",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iNjBqbDZaR01ESnlYNG8wN2F4OE9MWHl4QVhmTnRDTmh6MkFRa2ctbXpxTGFBbER6TmlGLUZhUUw1NXFsT3VtUmEwemRKdFBwTE1r?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/24 21:35",
+   "ts": 1798115701.0,
+   "teams": [
+    "스팅스아이치"
+   ],
+   "title_kr": "스팅스아이치가 토리디팔코의 수술실시를 보고..."
+  },
+  {
+   "title": "【HIGHLIGHTS】2026.12.06 ヴォレアス北海道 vs 東京グレートベアーズ",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ieUZ0MGVNYlZBaVo3SzE2V05ybG9wem5GQ0VjVTZIWkxBalJkYVJiN3U5OEJ4S0U2dG1aSmxLZFFJTWF2aWZqbTJoalFHU2d6R1VWS1RzQ0lSaGZp?oc=5",
+   "source": "YouTube",
+   "lang": "ja",
+   "time": "12/24 20:22",
+   "ts": 1798111327.0,
+   "teams": [
+    "보레아스",
+    "도쿄GB"
+   ],
+   "title_kr": "【HIGHLIGHTS】2026.12.06 보레아스 vs 도쿄GB"
+  },
+  {
+   "title": "舞洲で大阪ブルテオンが2連勝 盤石の強さ、甲斐選手は両日で11得点",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTVEpmMnhmVllQT2VxSVhJRWQ3YlJqUy11YTR1NjlyUzFwWHhGQW9lZTJ1dzFtVVpRZ21NVVUyNDdRUDFJMXdsMTVqT1pWTkV1X3pJdQ?oc=5",
+   "source": "大阪ベイ経済新聞",
+   "lang": "ja",
+   "time": "12/24 19:16",
+   "ts": 1798107417.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "마이즈에서 오사카B가 2연승 반석의 힘, 카이 선수는 양일로 11득점"
+  },
+  {
+   "title": "舞洲で大阪ブルテオンが2連勝 盤石の強さ、甲斐選手は両日で11得点（みんなの経済新聞ネットワーク）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zY1hPYzI2Zk8tNWpVa3J4bmhYcUJIOW0tOFJ2ZngtcVZDa0FOWGUzYzJ6Q2s5SUQ3MElqUUhWNHBldWR6YTJfWjJpYmZxR1lTQnpzdFlzenBWQjRNN2s3WU5wVDd4MUFmXzVZcm5kd2Zja3BhX1ZsaTlsZmxXWVU?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/24 19:08",
+   "ts": 1798106928.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "마이즈에서 오사카B가 2연승 반석의 힘, 카이 선수는 양일로 11득점(모두의 경제 신문 네트워크)"
   },
   {
    "title": "首位争いは2ゲーム差に4チームがひしめく混戦。SVリーグ 男子第9節のみどころ",
@@ -19,6 +108,16 @@
    "ts": 1798096802.0,
    "teams": [],
    "title_kr": "선두 다툼은 2게임 차이에 4팀이 북적거리는 혼전. SV리그 남자 제9절의 볼거리"
+  },
+  {
+   "title": "首位争いは2ゲーム差に4チームがひしめく混戦。SVリーグ 男子第9節のみどころ（J SPORTS）",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWC02ckFpb3F3eXQxQ1AweEpXdDdkWWZibGRxbUxiLWVwUjEwSHVtODlHU0hXN2hMUTVDS1liU3JOOExYTDUwS3BCUHJkUEY1SHNERWpMcW43b2tKdks4LTU2OU5qY0ZSMjBXM0x0Mk03YXh4QVF0VmN4TDJjY0swWTFfcjlWb2Z1?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/24 16:20",
+   "ts": 1798096802.0,
+   "teams": [],
+   "title_kr": "선두 다툼은 2게임 차이에 4팀이 북적거리는 혼전. SV리그 남자 제9절의 볼거리(J SPORTS)"
   },
   {
    "title": "昨季優勝の大阪Ｂが、共にした選手横断幕をタオルホルダーにアップサイクル！",
@@ -33,9 +132,22 @@
    "title_kr": "지난 시즌 우승의 오사카B가 함께 한 선수 횡단 막을 타월 홀더에 업 사이클!"
   },
   {
+   "title": "【SV男子 第9節見どころ】天皇杯準決勝で敗れた東京GBが大阪Bとの再戦に臨む！ 年内最後の熱戦に期待",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONkg1WWRzb2dRZHBmZUhmYVNtVGRVbVhRN1JEWWJLZXJFSDhjVVZHYTVlSGhLcGdGZmlIc1lGMmQzbTJ1UDFkU1lYazBLdldnRk16ZGt6dllKRVE4eU5IbElBcHp1b0t2azFPNU1HODRITnNwUW1OYkp1ak9QNTZmR29SRVZlbHc3S3RlMFF3?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/24 14:19",
+   "ts": 1798089550.0,
+   "teams": [
+    "도쿄GB",
+    "오사카B"
+   ],
+   "title_kr": "【SV 남자 제9절 볼거리】천황배 준결승에서 패한 도쿄GB가 오사카B와의 재전에 임한다! 연내 마지막 열전에 기대"
+  },
+  {
    "title": "【SV男子 第9節見どころ】天皇杯準決勝で敗れた東京GBが大阪Ｂとの再戦に臨む！ 年内最後の熱戦に期待",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxOTBMN05VN2thdWdBUjJRWHlVN0ltdmxXRy1rT3BsSkJtVkZsYkxGeDdNRUlWNy00QmdwQ01pU25PY1NkVjY4aWMtajM0N3BOcHE4?oc=5",
-   "source": "バレーボールキング",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EU2xlS1hBTHFMVmlaQlhNRGNkdFN3ZThrc19wWTBQUEpqdVFGZjZXeHJhaVE3MVROekJGd051bUJZXzJFT2NSb2ZIcm0yT1VROUthSlZsbnhJRUFiOS15X2RKUVF4cHZTbm1Nc2hB?oc=5",
+   "source": "au Webポータル",
    "lang": "ja",
    "time": "12/24 14:00",
    "ts": 1798088400.0,
@@ -95,11 +207,11 @@
   },
   {
    "title": "バレー最高峰SVリーグで史上初の北海道ダービー 旭川でヴォレアス北海道が2連勝 地元出身の外崎選手が支援に感謝 北海道イエロースターズ張育陞選手は古巣戦",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZkUxRENRRURIUnlwSU9BOEprS0h1U2RpRkFzTW94SzdaQjBLZUt4OXpDM3hYRjFmQmdjOVItRDNIaVo4NTZTVk52b2E0a2RreFFLQkVsT0EwaFdmUTJPOU9wYXBVV1JFOXl0aUVXc9IBdEFVX3lxTE1TbXFRbjJUS05FODdxbHpCODE1VWVPM0Q5VUJLTVR1cXdMZG1NY0ZwaVd5UVpBVHBRVXZyZ3BZSzg4bXh4MW5BUDlLdi1BTWZlWDBjSElQbXFVRjk3RXBUcEpEeHlDWm1VZHYzSW9TWkJZdlAx?oc=5",
-   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CTmVrUGFMWkUtX0IyUjB3LWlfSDB0UG1QQWx0R0ZmRWcxbld4TVV6TkVIVVk5U3BQUi1hbkszbGl2eWplTzN2RFpNdl9mRzFFdnpEVFpwMTMwcGhncU9WbmhsNDBWb200Rzhycmp1RF9pNEc4WXZHNHAzMjh0WUk?oc=5",
+   "source": "Yahoo!ニュース",
    "lang": "ja",
    "time": "12/23 21:10",
-   "ts": 1798027800.0,
+   "ts": 1798027826.0,
    "teams": [
     "보레아스",
     "홋카이도YS"
@@ -129,28 +241,16 @@
    "title_kr": "도레이 시가, 10연패로부터의 역습. 가시무라 마도카가 코트에서 발하는 존재감"
   },
   {
-   "title": "東レアローズ滋賀、10連敗からの逆襲。樫村まどかがコートで放つ存在感 (J SPORTS)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYTBnNFhVa2gxNm1ERkZpcDFIY0FCZE9KZ3I2YXJHaEtlOENsc2RnZXlPNTJPSzVFV3phRnpPOEFRRHdWWjB4R0FmMFo3d0JGNmZhQ2hwVV9SdDdlemFWam1rX09tckRsU21JbHZDaDBlSF9ONFc3RHdPaVVkTHZobk1BZnZvSDg4T1JnUFRR?oc=5",
+   "title": "【関西スポーツ賞】SVリーグ初優勝の大阪ブルテオンが表彰式に出席 清水邦広コーチ「チーム一丸の優勝」（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWko4dXpqSkcycUZ1bjVPU2RNNjc5T2lzYnBsOE8wRlc1SEN4b2UzdUc2OVVRaG0tZ25aQWxXcmxmV29mXzlNVENlQ3VUMlNVVU9fU2o3Q1V0WE96aVZKZEJ1a1VXQjVxRUlVdW9xY3NXT2QzakhfMS1NeU5rYXM?oc=5",
    "source": "Yahoo!ニュース",
    "lang": "ja",
-   "time": "12/23 19:11",
-   "ts": 1798020697.0,
-   "teams": [
-    "도레이"
-   ],
-   "title_kr": "도레이 시가, 10연패로부터의 역습. 가루무라 마도카가 코트에서 발하는 존재감 (J SPORTS)"
-  },
-  {
-   "title": "【関西スポーツ賞】SVリーグ初優勝の大阪ブルテオンが表彰式に出席　清水邦広コーチ「チーム一丸の優勝」",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMEViTFByNEk5YWVUaFppajN6V2RGaGZlemQwNjRpaVozOFVKbV9tV1pPRlVreHllWkJsVi1sUFZRLXFiWXdSMW9NVHJwY3pSaTZxbTF0Vll3RXdPZW9VNzZNVEpiNFByUHl5Nnl3SF8yNm83aDJVX1EzWXpKZm5pSlYtY3U0S1JweEU4bmtneHI0aTlyc25TZHJHalk4OXRw0gGTAUFVX3lxTE0zV0pib0ZrdUJaR3E3d0dxcG1aM1hZNWxyaDFQUXVIdzZMWkFJWEJEdWJVQkNvcG5RbWwzaVl3QzVWODFvMS10MGFlT1VoWW93dXJFczFMdnZPS0ZjQjhWVm8tc0ljam9FSk9JYUpoSFBXWTR0c1hva2dOMXhZSXYzZ1VpNG9wT09UT2xqV3FfcFp0bw?oc=5",
-   "source": "ｄメニューニュース",
-   "lang": "ja",
-   "time": "12/23 18:10",
-   "ts": 1798017000.0,
+   "time": "12/23 18:09",
+   "ts": 1798016995.0,
    "teams": [
     "오사카B"
    ],
-   "title_kr": "【간사이 스포츠상】SV리그 첫 우승의 오사카B가 표창식에 출석 시미즈 쿠니히로 코치 「팀 이치마루의 우승」"
+   "title_kr": "【간사이 스포츠상】SV리그 첫 우승의 오사카B가 표창식에 출석 시미즈 쿠니히로 코치 「팀 이치마루의 우승」(스포니치아넥스)"
   },
   {
    "title": "“負けず嫌い”なセッターの原点…東レアローズ静岡・中島健斗が語るキオクとミライ【TOBI»RUSH】",
@@ -212,7 +312,7 @@
   },
   {
    "title": "【開催レポート】エムット presents SV.LEAGUE ALL STAR GAMES 2026-27 HOKKAIDO 開催記者会見",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfUVh6V0xsR2NhaXlXOVRPUW1Cbkl5SnJIUTlGNkkyTmRqMVczVjhUTi1VdEFfTjViSC12NWJEVEJraFRkOUxiTnVwTFhoaWVVclV2Yw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DMUFGUS1hZi1sTk84S3lsWkVUaEJmd2VBLVhjbzlES0dramNXYmlyVnN6cHJPeFVncFJ5X1JHdTFLckdycTFocFp6ODZoQ2c4TGNRdw?oc=5",
    "source": "ジャパンバレーボールリーグ",
    "lang": "ja",
    "time": "12/23 01:45",
@@ -233,48 +333,14 @@
    "title_kr": "히로시마가 경마와 토모모토의 띠 같은 날을 발표! 양 선수에게의 질문도 모집"
   },
   {
-   "title": "SVリーグ女子 東レアローズ滋賀が１１試合ぶりの勝利（BBCびわ湖放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jS2lZSFpSUkpfcmp6THFnSXhSc0ljN1F0NGZkcHpzZC1aODNpNy1MV25rOHEyUGVxN3BESTUzUm5odkY3UlhueGpfRmJkank2dXFQSjRaVDFoZ3dkbjBETXQ3bnU3RmJndTMyN29hUGhkQzFxUWo1Q0w2NFJSVFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/22 19:51",
-   "ts": 1797936718.0,
-   "teams": [
-    "도레이"
-   ],
-   "title_kr": "SV리그 여자 도레이 시가가 11경기만의 승리(BBC 비와코 방송)"
-  },
-  {
-   "title": "広島THが當麻と舛本の帯同日を発表！ 両選手への質問も募集 (2026年12月22日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4N3ctcE1ZUUoxQzZtd1JWVU9oTm5DbE1hek9IUWxzZWhnZGZNU0VRT3VzM3JicmVuN3hPbE1wbGVsdktERV8wOTYwOGNFVkFqQld6ZXBuaXdZMVM1UWc?oc=5",
+   "title": "中央大が土井柊汰、笹本穏、舛本颯真のSVリーグ内定会見を実施！ 新たに2選手のイタリア派遣も発表",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wbWNsNXU3M2M1aGJzSFR4MkJsbk5WTDVneG9ySXpLS3d2OGJGb0pWZVJMTXBqNXhpVFdmeklnMGlWbWtqM0hvMzA1QUdObmxiQ3llQmJlWnVRb0x6QmZZ?oc=5",
    "source": "ライブドアニュース",
    "lang": "ja",
-   "time": "12/22 18:35",
-   "ts": 1797932134.0,
-   "teams": [
-    "히로시마"
-   ],
-   "title_kr": "히로시마가 참마와 료모토의 띠 같은 날을 발표! 양 선수에게의 질문도 모집"
-  },
-  {
-   "title": "中央大が土井柊汰、笹本穏、舛本颯真のSVリーグ内定会見を実施！ 新たに2選手のイタリア派遣も発表",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWE1aOE8zcGMzeVdQbk16Z2hVNE9nV2dDUmVldVBWQUJCd0pnNVJjRVJUOEM0dkxFNHNndmhDaXc5TllzeXFZdk1hb3RwWmVFcG82RFRxT29GRnM0LS1PTXNmVDR4UXJJd0F6VzBn?oc=5",
-   "source": "au Webポータル",
-   "lang": "ja",
-   "time": "12/22 18:23",
-   "ts": 1797931380.0,
+   "time": "12/23 01:05",
+   "ts": 1797955531.0,
    "teams": [],
    "title_kr": "츄오대가 도이 柊汰, 사사모토 온천, 아도모토 고진의 SV리그 내 정회견을 실시! 새롭게 2선수의 이탈리아 파견도 발표"
-  },
-  {
-   "title": "《エムット presents SV.LEAGUE ALL STAR GAMES 2026-27 HOKKAIDO》開催に向け、記者会見を開催",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1YXEyRGNkMktrZHBGU1BLWGFSVFZUWTdsWnNFMTllRDVidlZVMUUzQkhVeGxfSW9DZjJSTEx4dkNDeHhBYXlLTWFLLXROcVk?oc=5",
-   "source": "北海道ボールパークFビレッジ",
-   "lang": "ja",
-   "time": "12/22 17:27",
-   "ts": 1797928036.0,
-   "teams": [],
-   "title_kr": "《엠트 presents SV리그 ALL STAR GAMES 2026-27 HOKKAIDO》 개최를 위해 기자회견 개최"
   }
  ]
 }
