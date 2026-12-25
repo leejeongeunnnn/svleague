@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "title": "ヴォレアスが信州松本戦、イエスタが東レ静岡戦 26、27日 SVリーグ",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zdzcwWl9iaHRoTHRuZW5rekZnSFowMzJWUmdBTkg5ZGZRV2p5UFVYcnMwcU1uZUkxNV9mSlZxYV9pSHF6YXB2bHVDT3RoOTdlbTNuaDk4bmtGZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "lang": "ja",
+   "time": "12/25 18:23",
+   "ts": 1798190597.0,
+   "teams": [
+    "보레아스",
+    "도레이"
+   ],
+   "title_kr": "보레아스가 신슈 마츠모토전, 예스타가 도레이전 26, 27일 SV리그"
+  },
+  {
+   "title": "大阪ブルテオンが2月21日（日）に「GOOD NATURE STATION プレゼンツマッチ」を京都で開催！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41YnA3Skt4WERDZTRrTGdBWUJqMlQ3b3o5UDctRUtHQTNlblRkckNRQkVsT2hNNm9wM0tPTDJuYlExeG1FMTRhNGZpcVJoa1FVNmFZ?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/25 18:08",
+   "ts": 1798189706.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "오사카B가 2월 21일 (일)에 \"GOOD NATURE STATION 선물 매치\"를 교토에서 개최!"
+  },
+  {
+   "title": "日本製鉄堺ブレイザーズが新年最初のホームゲームで新春イベント開催！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Qb1B5b1VZYzNzWm5TQmZUeXdkX0xnZUVTajJSMmxaTXQxcEVUVFJEYlB3TDhBWklNaEdsVzhuUUFVZVY2X0IyejNzVkhrT0tGMHhF?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/25 18:08",
+   "ts": 1798189680.0,
+   "teams": [
+    "사카이"
+   ],
+   "title_kr": "사카이가 새해 첫 홈 게임에서 신춘 이벤트 개최!"
+  },
+  {
+   "title": "1/16に開催される東京GBのホームゲームに総合格闘家の三浦孝太さんが出演！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lWWRackFKbnFxaXIxQTBXX2s2YU14NTNaMm12bHVxMVVBeWtIbzlTY2pjNUp1QTJwazNxMXNZMDQ0VVFaZnJkbEI1NWlkTjFHLW13?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/25 18:00",
+   "ts": 1798189200.0,
+   "teams": [
+    "도쿄GB"
+   ],
+   "title_kr": "1/16에 개최되는 도쿄GB의 홈 게임에 종합 격투가 미우라 타카타 씨가 출연!"
+  },
+  {
+   "title": "バレー推し：転機は「初の挫折」大阪B甲斐優斗と永野コーチ、二人三脚の日々",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZSV9zc0VENWtNaEZScU1FUGdqQklsX3d5VlBnNnRJMWxTNGNXekhmZUVic2ZZNVdscloyYWthOWRzVENNSTNBLW14MDBaQzJDM1N5V0hBYzE5Rjc5NzBuaUlyRnlGeVU?oc=5",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "time": "12/25 18:00",
+   "ts": 1798189200.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "배구추천 : 전기는 \"첫 좌절\"오사카B 가이 마사토와 나가노 코치, 두 사람 삼각대의 날들"
+  },
+  {
    "title": "【特別インタビュー】イタリア代表・日本製鉄堺ブレイザーズ主将トンマーゾ・リナルディ「チームのみんなは家族のような存在。ダブル主将の大宅真樹とは言葉の壁を越えて支え合っている」",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kcFVXS3ZJUkVrZGxuQUQtMkljWjdyZXlJZTlqZEhZeEFoWkVhWDZVVzRIT1E5ckJlT2ZjY1FKTFY3RUJPXzA5dC1tblRIZw?oc=5",
    "source": "バレーボールマガジン",
@@ -47,18 +108,6 @@
     "스팅스아이치"
    ],
    "title_kr": "SV남자 5위의 스팅스 아이치, 토리 디팔코가 수술… 복귀 시기는 공표하지 않고"
-  },
-  {
-   "title": "2026-27 大同生命SV.LEAGUE MEN レギュラーシーズン 第14節 vs.日本製鉄堺ブレイザーズ戦｜ホームゲーム詳細",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tTHlkcjZkemJTN3BoVU1BVVhQMlhlYm9OOGF0Y29UUy1iaUU5YzZsTXE5RzVvdXE4ZTlTSXVGSmFvQUdwdlpaNnc2dVVHdTRIRW9xSXA4WDhwODRVbnpmN0ZZbW9YNGxzUXNZ?oc=5",
-   "source": "大阪ブルテオン",
-   "lang": "ja",
-   "time": "12/25 08:18",
-   "ts": 1798154316.0,
-   "teams": [
-    "사카이"
-   ],
-   "title_kr": "2026-27 다이도생명SV리그 MEN 레귤러 시즌 제14절 vs. 사카이 전 | 홈 게임 상세"
   },
   {
    "title": "【バレー】サントリー・柏田樹「東京GBのサーブ＆ブロックに苦しめられた」 SV男子会見（バレーボールマガジン）",
@@ -136,18 +185,6 @@
    "title_kr": "【HIGHLIGHTS】2026.12.06 보레아스 vs 도쿄GB"
   },
   {
-   "title": "舞洲で大阪ブルテオンが2連勝 盤石の強さ、甲斐選手は両日で11得点",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTVEpmMnhmVllQT2VxSVhJRWQ3YlJqUy11YTR1NjlyUzFwWHhGQW9lZTJ1dzFtVVpRZ21NVVUyNDdRUDFJMXdsMTVqT1pWTkV1X3pJdQ?oc=5",
-   "source": "大阪ベイ経済新聞",
-   "lang": "ja",
-   "time": "12/24 19:16",
-   "ts": 1798107417.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "마이즈에서 오사카B가 2연승 반석의 힘, 카이 선수는 양일로 11득점"
-  },
-  {
    "title": "舞洲で大阪ブルテオンが2連勝 盤石の強さ、甲斐選手は両日で11得点（みんなの経済新聞ネットワーク）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zY1hPYzI2Zk8tNWpVa3J4bmhYcUJIOW0tOFJ2ZngtcVZDa0FOWGUzYzJ6Q2s5SUQ3MElqUUhWNHBldWR6YTJfWjJpYmZxR1lTQnpzdFlzenBWQjRNN2s3WU5wVDd4MUFmXzVZcm5kd2Zja3BhX1ZsaTlsZmxXWVU?oc=5",
    "source": "Yahoo!ニュース",
@@ -206,8 +243,8 @@
   },
   {
    "title": "【SV男子 第9節見どころ】天皇杯準決勝で敗れた東京GBが大阪Ｂとの再戦に臨む！ 年内最後の熱戦に期待",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxOTBMN05VN2thdWdBUjJRWHlVN0ltdmxXRy1rT3BsSkJtVkZsYkxGeDdNRUlWNy00QmdwQ01pU25PY1NkVjY4aWMtajM0N3BOcHE4?oc=5",
-   "source": "バレーボールキング",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15cGhTTGoxSEhUM0xnTG5maE5LY0QzTnNVUV9sVkIweXVOblNtT1VKR1R6aWFqZjM0dk5iZjZZOFE0S3hybFhLaEtDTEFmakhEN0xPdDBqUXJpWFVFcjN3?oc=5",
+   "source": "ライブドアニュース",
    "lang": "ja",
    "time": "12/24 14:00",
    "ts": 1798088400.0,
@@ -287,52 +324,6 @@
     "도레이"
    ],
    "title_kr": "도레이 시가, 10연패로부터의 역습. 가시무라 마도카가 코트에서 발하는 존재감"
-  },
-  {
-   "title": "大阪ブルテオン　関西スポーツ賞授賞式に出席　清水邦広コーチは「チーム一丸の優勝」",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mM2Z1bkUyU3NLNHVJem5UZXhmV09zbjNkZGdZU0ZRaERycGsxMk1aUzA3TVR2eUhMWk5oRjEwakE5djdWY09ENEszVl9pN3IwT1k0cWs1NkltMnliVHJLcE5lcFNHaGpZYkFkZtIBckFVX3lxTE1fNS1pbGc4eWlETUtfMzhkNVo4VThVVUZSek9lS2ZaZC1HZ3NkSk1hMGJVclRHN0tqbl8wTHBVUV82Nmh5eHB2UE5Vc192Rzd2ZVV6Z2dpYlA1RGJjQmtzX3hGUVZPUFRuN1lVRHJCMVFfdw?oc=5",
-   "source": "Infoseek",
-   "lang": "ja",
-   "time": "12/23 18:13",
-   "ts": 1798017229.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "오사카B 간사이 스포츠 상 시상식에 출석 시미즈 쿠니히로 코치는 「팀 이치마루의 우승」"
-  },
-  {
-   "title": "【関西スポーツ賞】SVリーグ初優勝の大阪ブルテオンが表彰式に出席 清水邦広コーチ「チーム一丸の優勝」",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44d1dkbGJWR1R1WTQ5WHUxTFlJWU13Ymp3SEg0TnlfaUNvTHNTUEhrYVc5dVV2TlhoRVdjdUhSWUh0MUk2TUJLSVlMUWFSMDJGMVFkRTF0T2NjZDVGcnJr?oc=5",
-   "source": "ライブドアニュース",
-   "lang": "ja",
-   "time": "12/23 18:09",
-   "ts": 1798016995.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "【간사이 스포츠상】SV리그 첫 우승의 오사카B가 표창식에 출석 시미즈 쿠니히로 코치 「팀 이치마루의 우승」"
-  },
-  {
-   "title": "“負けず嫌い”なセッターの原点…東レアローズ静岡・中島健斗が語るキオクとミライ【TOBI»RUSH】",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBeXpCNFI0Rmk4UFdDS3JyX2VOc0ItSjBMenA5blJEM2dVSHdNaS1uZVk2YnM2dVd3b2tmVWVxNlFoVkMzM08tR1R1NmxIMEhMb2FV?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/23 18:00",
-   "ts": 1798016400.0,
-   "teams": [
-    "도레이"
-   ],
-   "title_kr": "\"지지 않고 싫어\"세터의 원점 ... 도레이 나카시마 겐토가 말하는 키오쿠와 미라이 [TOBI»RUSH]"
-  },
-  {
-   "title": "バレーボール部 SVリーグ内定及び海外派遣に関する記者会見を実施しました（2026年度） |",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMUJtQXNhQUtHYTJ0cjdpZHkxNnA2WTI5UUJXdjZjbjdTaUpma2hvLWVjb0toZ1hOcnI0Wi1hZXc3MU9XSU1zLVd3OEpkTUxpTTUzZE1lRWtrRnNlX3FsVkJuRkg0ZWFYMzQ2ZDlwMDBYUDd1NHc?oc=5",
-   "source": "中央大学",
-   "lang": "ja",
-   "time": "12/23 17:10",
-   "ts": 1798013459.0,
-   "teams": [],
-   "title_kr": "배구부 SV리그 내정 및 해외 파견에 관한 기자 회견을 실시했습니다(2026년도) |"
   }
  ]
 }
