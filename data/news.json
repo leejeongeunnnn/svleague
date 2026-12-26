@@ -1,6 +1,53 @@
 {
  "items": [
   {
+   "title": "【速報】SAGA久光スプリングス、東レアローズ滋賀に1－3で敗れる バレーボール・SVリーグ女子西地区（佐賀新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YdlpGOTN1SnFyQnE4X1B3WnZvN2lCYXRJYkhkYXFOXzBNV2RadDQ0OFM3RWkyVFllUzE2ck9sa1FxR1JhMzVCcl8xS3ZJWFVXM2VDX2VCWS1FLUVPMzZXclpyMGNnOEFVdjdSZUI5eTk1c1ZNbDkyQ3ZURjROU28?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/26 15:33",
+   "ts": 1798266799.0,
+   "teams": [
+    "도레이"
+   ]
+  },
+  {
+   "title": "【速報】SVリーグ男子・フラーゴラッド鹿児島、3連敗 サントリーに1－3",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GNDFSU3RadkpKbjJtNmxEVVBaeVNpVkpDWTVsa1NkOEtITnVRelByNkJycGFpTHAwZEYxbVFmSF9JelN3U1ZJSHp1R0MweF85WVZQVnRFUFByaUwwSTNfQ0dR?oc=5",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "time": "12/26 15:21",
+   "ts": 1798266060.0,
+   "teams": [
+    "가고시마",
+    "산토리"
+   ]
+  },
+  {
+   "title": "東京GB－大阪B バレーボールSVリーグ [写真特集1/2]",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45cWwwZUtyanA5a1RHN1FGS2kwdi0xTHFBeG5jTWNXdWdSYUNoWE5PRHhMSkZpVEdNTnJuUDl4Q3VpNngxRlc5RGJXM3ZzRENWNUVEUTg5SkFMZW1rTnMxMmo2TlVyQQ?oc=5",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "time": "12/26 14:50",
+   "ts": 1798264257.0,
+   "teams": [
+    "도쿄GB",
+    "오사카B"
+   ]
+  },
+  {
+   "title": "東レアローズ静岡 vs. 北海道イエロースターズ(12/26) 男子 第9節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56VjlRSW9tUzdkNHd6MUM3ZktvRG1wdXhwZ2VJNVJqTWpPQ29hQWFvVlczbENEbm5mbmhDX1lzT3UxRFc5cnpERFNDYkRMaFV5VE5YZUE0LV8yTWFjZTdlN3RYLTRqMVRUcjBReEFNV3M5Zw?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/26 12:41",
+   "ts": 1798256472.0,
+   "teams": [
+    "도레이",
+    "홋카이도YS"
+   ]
+  },
+  {
    "title": "【写真】SVリーグ男子フラーゴラッド鹿児島、２６日からサントリー戦 前節に相次いだ連係ミス、修正が鍵",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HUHdfLUd0NVpvMERHdVNWMDlDYWc2T3E3YlRfOGhhSDZ3X2Yxc0t1MUpKTVoxWk1EdEFKRmpCNTF1dlB0NDVLVGoyVi1JUjFQQzlCRC1uTQ?oc=5",
    "source": "南日本新聞",
@@ -28,19 +75,6 @@
    "title_kr": "SV리그 <보레아스>신슈 마츠모토전/< 홋카이도YS>"
   },
   {
-   "title": "日本製鉄堺ブレイザーズ vs. ジェイテクトSTINGS愛知(12/27) 男子 第9節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pbFB6aldkVTl4WnFoLTRhbk1BUHBIRzFkemRoQXFyUXhlLU11TXdHQjdrcjc1SEhMQW1YOUwwRWMxcHRFSWZERi1tajNWSDlIb2ZmelhSS0swR0llR25NNkxuWGVmem1fbEhka3djQ0JUQQ?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "12/25 23:51",
-   "ts": 1798210284.0,
-   "teams": [
-    "사카이",
-    "스팅스아이치"
-   ],
-   "title_kr": "사카이 vs. 스팅스아이치 (12/27) 남자 제9절【다이도생명SV리그 2026-27】"
-  },
-  {
    "title": "ヴォレアスが信州松本戦、イエスタが東レ静岡戦 26、27日 SVリーグ",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zdzcwWl9iaHRoTHRuZW5rekZnSFowMzJWUmdBTkg5ZGZRV2p5UFVYcnMwcU1uZUkxNV9mSlZxYV9pSHF6YXB2bHVDT3RoOTdlbTNuaDk4bmtGZw?oc=5",
    "source": "北海道新聞デジタル",
@@ -64,18 +98,6 @@
     "도쿄GB"
    ],
    "title_kr": "1/16에 개최되는 도쿄GB의 홈 게임에 종합 격투가 미우라 타카타 씨가 출연!"
-  },
-  {
-   "title": "バレー推し：転機は「初の挫折」大阪B甲斐優斗と永野コーチ、二人三脚の日々",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVWE1sOHZjcjdIS1lMTXRJM1RMaFRrc3hqZWtLWVJEVHlWSnJIU211LThud2dBd3NVRTdTU21NTzBqM3NJamZqM19TdG90S3p0NG5PelExa21zNVJleHNjb2NLbUxBQzBX?oc=5",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "time": "12/25 18:00",
-   "ts": 1798189200.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "배구추천 : 전기는 \"첫 좌절\"오사카B 가이 마사토와 나가노 코치, 두 사람 삼각대의 날들"
   },
   {
    "title": "【特別インタビュー】イタリア代表・日本製鉄堺ブレイザーズ主将トンマーゾ・リナルディ「チームのみんなは家族のような存在。ダブル主将の大宅真樹とは言葉の壁を越えて支え合っている」",
@@ -126,18 +148,6 @@
    "title_kr": "사카이가 새해 첫 홈 게임에서 신춘 이벤트 개최!"
   },
   {
-   "title": "東京グレートベアーズのホームゲームに三浦孝太選手が出演",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5VeEhzSjYta1czYTBGUnRrMzVaVGg5UzBOTGZtS0tzMmNPdlFwdGQ4OUxBd1p3TUdWUUtnM014ZzRHSXJxQWhr?oc=5",
-   "source": "Dellows News",
-   "lang": "ja",
-   "time": "12/25 13:00",
-   "ts": 1798171202.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "도쿄GB의 홈 게임에 미우라 타카타 선수가 출연"
-  },
-  {
    "title": "ヴォレアス運営会社 東神楽町、富良野市と連携協定 健康増進やスポーツ振興",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qZjNDbmhRZGo1R0xXdGpYZGtIbFYyd3NRMjY2TWNoREtpRG51SnNTMGlTSGxfdm5CU0ZmNW1PelhlSTBjVGlma2NIQQ?oc=5",
    "source": "47NEWS",
@@ -160,6 +170,15 @@
     "스팅스아이치"
    ],
    "title_kr": "SV남자 5위의 스팅스 아이치, 토리 디팔코가 수술… 복귀 시기는 공표하지 않고"
+  },
+  {
+   "title": "【2026-27】SVリーグオールスターゲームの視聴方法！配信サービスやテレビ放送、日程・出場選手について解説！",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sc21zRll0WVJsVDFBWUVfUEQycGpWWS1CODhYRkxtdGMyMFQzNURRTVJqUXJ3eHI1LVl4TC13U2lxNE9IcVNuU0ExX09EZTVYOElTLXJ0SENTMmlMYUE?oc=5",
+   "source": "スポカレ",
+   "lang": "ja",
+   "time": "12/25 10:15",
+   "ts": 1798161351.0,
+   "teams": []
   },
   {
    "title": "【バレー】サントリー・柏田樹「東京GBのサーブ＆ブロックに苦しめられた」 SV男子会見（バレーボールマガジン）",
@@ -291,68 +310,6 @@
    "ts": 1798096802.0,
    "teams": [],
    "title_kr": "선두 다툼은 2게임 차이에 4팀이 북적거리는 혼전. SV리그 남자 제9절의 볼거리 (J SPORTS)"
-  },
-  {
-   "title": "昨季優勝の大阪Bが、共にした選手横断幕をタオルホルダーにアップサイクル！（バレーボールキング）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKX09yOEFjbWFYWGFhZVFSQjhBVmUzckl1LTZsdnE3TGppY1czYXhBRXJ1RG52S2Z4V2E3dkJsUUstTEVSYlJ5eHhhcDNTb1prWkc2MkR1U2FSS1habW9WMTRPQV9mRTJTZTV2V3FET1IzUlZJdjVnblhpQjd4eDA?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/24 14:47",
-   "ts": 1798091279.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "지난 시즌 우승의 오사카B가 함께 한 선수 횡단 막을 타월 홀더에 업 사이클! (배구 킹)"
-  },
-  {
-   "title": "【SV男子 第9節見どころ】天皇杯準決勝で敗れた東京GBが大阪Bとの再戦に臨む！ 年内最後の熱戦に期待",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONkg1WWRzb2dRZHBmZUhmYVNtVGRVbVhRN1JEWWJLZXJFSDhjVVZHYTVlSGhLcGdGZmlIc1lGMmQzbTJ1UDFkU1lYazBLdldnRk16ZGt6dllKRVE4eU5IbElBcHp1b0t2azFPNU1HODRITnNwUW1OYkp1ak9QNTZmR29SRVZlbHc3S3RlMFF3?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/24 14:19",
-   "ts": 1798089550.0,
-   "teams": [
-    "도쿄GB",
-    "오사카B"
-   ],
-   "title_kr": "【SV 남자 제9절 볼거리】천황배 준결승에서 패한 도쿄GB가 오사카B와의 재전에 임한다! 연내 마지막 열전에 기대"
-  },
-  {
-   "title": "【SV男子 第9節見どころ】天皇杯準決勝で敗れた東京GBが大阪Ｂとの再戦に臨む！ 年内最後の熱戦に期待",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxOTBMN05VN2thdWdBUjJRWHlVN0ltdmxXRy1rT3BsSkJtVkZsYkxGeDdNRUlWNy00QmdwQ01pU25PY1NkVjY4aWMtajM0N3BOcHE4?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/24 14:00",
-   "ts": 1798088400.0,
-   "teams": [
-    "도쿄GB",
-    "오사카B"
-   ],
-   "title_kr": "【SV 남자 제9절 볼거리】천황배 준결승에서 패한 도쿄GB가 오사카B와의 재전에 임한다! 연내 마지막 열전에 기대"
-  },
-  {
-   "title": "エスコンでバレーボール！SVリーグ3選手が意気込み！ヴォレアス・外崎「バレーの魅力や面白さ知ってほしい」",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOV9kazZzeElrVnU3MXljTktsbF9heUJjM3dkM0o3UW9KTDlNdzU0d1NjUmQ2ejlUSFJGQUI5aFZsckpTZjl4UHI1NnUyT282cWY3T3lNX0ZXeDBNZllraDkyeW9IVTR1QmVKWlhRT1U0RWt6ZV8yVTFmYXBXV3FuNUIzcVhxUQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "lang": "ja",
-   "time": "12/24 13:34",
-   "ts": 1798086856.0,
-   "teams": [
-    "보레아스"
-   ],
-   "title_kr": "에스콘으로 배구!SV리그 3선수가 자세! 보레아스 ・외자키 「배구의 매력과 재미를 알고 싶다」"
-  },
-  {
-   "title": "選手への想いを、アリーナの大型ビジョンに。 大阪ブルテオンとファンがつくる応援広告「Cheering AD（チアリング アド）」",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TNnVrUjNHbDF4akhESWJuQXBraDhhUGVhQ2Z3Vm53NkZtcnZkcWpiWUo3VnYwcFE2amczZ3JweFMxUVZuWDNnTlFVLXFrb2xzdk5v?oc=5",
-   "source": "恵比寿発",
-   "lang": "ja",
-   "time": "12/24 11:01",
-   "ts": 1798077675.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "선수에 대한 마음을, 아레나의 대형 비전에. 오사카B와 팬이 만드는 응원 광고 \"Cheering AD (치어링 광고)\""
   }
  ]
 }
