@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "title": "SVリーグ男子・フラーゴラッド鹿児島、３連敗 サントリーに１―３ ミドルブロッカー２人が奮闘",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5venBDaUZoQVJyTVMwYlVSTFdFTjYtRkZQcjdnVUdNajlFUlllWk9jQi1sY1puT28tdHE4bTNGUDNpbFN1dkRWbXN4dGV6bGhFNmpHSlJmLUhmZ2xNMktKVEVR?oc=5",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "time": "12/27 06:00",
+   "ts": 1798318800.0,
+   "teams": [
+    "가고시마",
+    "산토리"
+   ],
+   "title_kr": "SV리그 남자·가고시마, 3연패 산토리에 1-3 미들 블로커 2명이 분투"
+  },
+  {
+   "title": "【写真】SVリーグ男子・フラーゴラッド鹿児島、３連敗 サントリーに１―３ ミドルブロッカー２人が奮闘",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Pa0xNTEZGa2hjLUl2Y09BdnI4dUxQQ2JHRV9EN2FjNUoya1h0dmFvT0pfUWVWTXAydFNxZGo1RmFEYUVydnZLUldpMDVsMnczV3VtZ3lQNA?oc=5",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "time": "12/27 06:00",
+   "ts": 1798318800.0,
+   "teams": [
+    "가고시마",
+    "산토리"
+   ],
+   "title_kr": "【사진】SV리그 남자·가고시마, 3연패 산토리에 1-3 미들 블로커 2명이 분투"
+  },
+  {
+   "title": "東京グレートベアーズ vs. 大阪ブルテオン(12/26) 男子 第9節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45eFlIQUdxMFlmSHB2cy01SXpmUmxPdV9QQ21oX0JPRURmNTB4c3M2d0N3R1ZQalVMZVg0WXBGYVF0N2ZYYW1XVGg1NWtHQ1kxSHNOWTBEcTBwSHFrZGN5SlIxNWNtWGhid0ZUWDVRZjQ1UQ?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/27 05:44",
+   "ts": 1798317888.0,
+   "teams": [
+    "도쿄GB",
+    "오사카B"
+   ],
+   "title_kr": "도쿄GB vs. 오사카B (12/26) 남자 제9절【다이도생명SV리그 2026-27】"
+  },
+  {
+   "title": "大阪ブルテオンが有明で14勝目 東京GBに3―0で首位守る、27日も同会場で対戦",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VanRUcjVsMmhRYURjSHVMUVdwZ2RBMTg1anR3aW1KMm1XTmhZYWl0Zkd6YkxRQjNpMzZkM3A4NTdyX2VGcFRmN0Z2NXV5b2NzX1BRdmlDVFZSMmJWb2c?oc=5",
+   "source": "とれまがニュース",
+   "lang": "ja",
+   "time": "12/27 04:45",
+   "ts": 1798314300.0,
+   "teams": [
+    "오사카B",
+    "도쿄GB"
+   ],
+   "title_kr": "오사카B가 아리아케에서 14승째 도쿄GB에 3-0으로 선두 지키는, 27일도 동 회장에서 대전"
+  },
+  {
+   "title": "サントリーサンバーズ大阪 vs. フラーゴラッド鹿児島(12/26) 男子 第9節【大同生命SVリーグ 2026-27】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IbjhRQzFIZkpvaWxRcURYZTlNcmNYM2ZyXzBsOWQtM1RsU2dtazY4UWZBMDlVbUt1WldqYlpGRkpSUTFiMXpPOFc2RzVnSHFHa2ZROGs3VEhrUTAzR1pOQlFjNVdJVHdoYVNPNlhITVpjdw?oc=5",
+   "source": "ABEMA",
+   "lang": "ja",
+   "time": "12/27 04:30",
+   "ts": 1798313422.0,
+   "teams": [
+    "산토리",
+    "가고시마"
+   ],
+   "title_kr": "산토리 vs. 가고시마 (12/26) 남자 제9절【다이도생명SV리그 2026-27】"
+  },
+  {
    "title": "大阪Bが東京GBにアウェイでストレート勝利し、首位をキープ。2位のWD名古屋は広島THに2-3で惜敗 SV男子",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12UXJ0YjlZbjYtNWN3SXVXNlg2eFExanVKQl80WkdxWUdtX2o3dGgwRHdDQkd2cnVXWm5PWklGZW1hOXduVmNxQi1nWGh1Zw?oc=5",
    "source": "バレーボールマガジン",
@@ -14,34 +79,6 @@
     "히로시마"
    ],
    "title_kr": "오사카B가 도쿄GB에 어웨이에서 스트레이트 승리, 선두를 유지. 2위 WD 나고야 는 히로시마 에 2-3에서 아쉬운 SV 남자"
-  },
-  {
-   "title": "【バレー】大阪Bが東京GBにアウェイでストレート勝利し、首位をキープ。2位のWD名古屋は広島THに2-3で惜敗 SV男子",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9McUV4QTRtS3E0d1oxT1hRTlRac3Q4V1lnb29oY0VtcEFtQmkzQjhJUFVHa3BDRUt5U0x5QU5FVEZ1Mmx2NUxoTHJjUEdIX1ByNFdhT2lzUUdPR3BsaTFGSnd1dGVWVW1hVHliQkkwWEtFNFRVUkFIWXd1X0ZUOFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/27 01:53",
-   "ts": 1798304039.0,
-   "teams": [
-    "오사카B",
-    "도쿄GB",
-    "WD나고야",
-    "히로시마"
-   ],
-   "title_kr": "【배구】오사카B가 도쿄GB에 어웨이에서 스트레이트 승리해, 선두를 유지. 2위 WD 나고야 는 히로시마 에 2-3에서 아쉬운 SV 남자"
-  },
-  {
-   "title": "東京グレートベアーズ vs. 大阪ブルテオン(12/26) 男子 第9節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45eFlIQUdxMFlmSHB2cy01SXpmUmxPdV9QQ21oX0JPRURmNTB4c3M2d0N3R1ZQalVMZVg0WXBGYVF0N2ZYYW1XVGg1NWtHQ1kxSHNOWTBEcTBwSHFrZGN5SlIxNWNtWGhid0ZUWDVRZjQ1UQ?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "12/27 01:43",
-   "ts": 1798303381.0,
-   "teams": [
-    "도쿄GB",
-    "오사카B"
-   ],
-   "title_kr": "도쿄GB vs. 오사카B (12/26) 남자 제9절【다이도생명SV리그 2026-27】"
   },
   {
    "title": "東レ静岡が2026-27シーズンの応援バスツアー開催を発表 2月に全2回実施",
@@ -68,30 +105,6 @@
    "title_kr": "도레이가 2026-27 시즌의 응원 버스 투어 개최를 발표 2월에 전 2회 실시(배구 킹)"
   },
   {
-   "title": "大阪Ｂが正月イベント「ブルフェス」を開催！ 1/2・3に縁日や限定フォトスポットが登場",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zQkhHTkJwbmthSDZvZ0xsVWQxSk9vQzZ6ZzBmRWVWRTMyWDdnekZuWi02bnkzSXZleWwxSFZEaVdnY0s2R1dEMHpEZl9vUGJvWllZ?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/26 22:29",
-   "ts": 1798291780.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "오사카B가 정월 이벤트 「불페스」를 개최! 1/2・3에 연일이나 한정 포토 스폿이 등장"
-  },
-  {
-   "title": "サントリーとFat Witch New Yorkが限定アクスタが当たるキャンペーンを実施！",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLRHVLcE1hazFXZ1F0SFBuRllYTk9oN0JQOTcySFJkUGN6d0F5Z3lCR0FFY19BYk1iZF9kTmdiV2RtWmtLRUIzNTdCTVd4bEUyZTA0?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/26 22:27",
-   "ts": 1798291660.0,
-   "teams": [
-    "산토리"
-   ],
-   "title_kr": "산토리와 Fat Witch New York이 한정 액스터가 맞는 캠페인을 실시!"
-  },
-  {
    "title": "【写真ギャラリー】2026.12.26 2026-27 大同生命SV.LEAGUE MEN 第9節 GAME1 東京GB 0-3 大阪Ｂ",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBianp3VmVvanc1NUFhaG1Zdy1HR2h3NEhidVg5YjZkRjlBckhVX2FpOHA2Y3d5S0dTUFljdk4zSDE4Wko2S2Y4ZFVuQkNNNmpDOHdF?oc=5",
    "source": "バレーボールキング",
@@ -116,19 +129,6 @@
     "오사카B"
    ],
    "title_kr": "【사진・4장째】【사진 갤러리】2026.12.26 2026-27 다이도생명SV리그 MEN 제9절 GAME1 도쿄GB 0-3 오사카B"
-  },
-  {
-   "title": "【写真・2枚目】【写真ギャラリー】2026.12.26 2026-27 大同生命SV.LEAGUE MEN 第9節 GAME1 東京GB 0-3 大阪Ｂ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYkttQjFlTnVnM0F1QzhZXzduRFZkcy1lX2xmOXFLSjZta3czYXhYamY4TjRsTXNtUlpUX1NHWWJ3MjFmaVFwcFFXd1ktd216emtoRTRKX2llNE1raTQ0?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/26 22:11",
-   "ts": 1798290682.0,
-   "teams": [
-    "도쿄GB",
-    "오사카B"
-   ],
-   "title_kr": "【사진・2장째】【사진 갤러리】2026.12.26 2026-27 다이도생명 SV리그 MEN 제9절 GAME1 도쿄GB 0-3 오사카B"
   },
   {
    "title": "信州松本トライデンツ、敗色濃厚から逆転劇 チーム一丸で連敗脱出【SVリーグ】",
@@ -205,6 +205,18 @@
    "title_kr": "SV리그 남자, 첫 해외 공식전을 방콕에서 개최 오사카B 대 보레아스 2027년 1월 23일 · 24일"
   },
   {
+   "title": "大阪Ｂが１４勝目",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZbWZxTHhIeFhZdy1kS3NjSVNoZGxuNmtIODduWFd4bkwwRnhDSVIzakdpVHVhUUZNQlM4RWVzZEVlTjlvTFBKU2RTUFNYZkxBRlNnTlp3bS16cjN5U08wM1pYcGs5UQ?oc=5",
+   "source": "愛媛新聞",
+   "lang": "ja",
+   "time": "12/26 20:02",
+   "ts": 1798282933.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "오사카B 14승"
+  },
+  {
    "title": "大阪Ｂが１４勝目 バレーボールＳＶリーグ",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Rblc4UUNYZFo1R2x5TjVWOWxNcFh2RnJjVnFMTjNBQlo1ajNDd1hVejlidkJkYW5aT3IxOENKREktME1VNFVoT2drVWJ0VVdR?oc=5",
    "source": "日本海新聞",
@@ -227,18 +239,6 @@
     "오사카B"
    ],
    "title_kr": "오사카B가 14승째 배구 SV리그(공동통신)"
-  },
-  {
-   "title": "大阪Ｂが１４勝目",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GUmhBZmtjVzBNb3ZBMmRxTTkzUWZjNW92Q1VZdFBrMzNzWFVjVTlvVlpIdDhuQ2tvTTYzclI0Wks0TWx1VE1NSUlRRjltenpGV1duZGFiWQ?oc=5",
-   "source": "埼玉新聞",
-   "lang": "ja",
-   "time": "12/26 19:59",
-   "ts": 1798282740.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "오사카B 14승"
   },
   {
    "title": "バレー推し：大阪B・山本智大「今季は僕にくるスパイクが少ない」東京GB戦",
@@ -360,8 +360,8 @@
    "title_kr": "예스타 3연패 도레이에 스트레이트패(26일)"
   },
   {
-   "title": "【速報】SVリーグ男子・フラーゴラッド鹿児島、3連敗 サントリーに1－3 (南日本新聞)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcGt5UW9aVDJwTFlXWnVvX2RPcFlfeWlDZGM5eU1GYVhlQUJobHhUSmUxVWZJZ0g5UjlMM0htd3JkRXFNSEFRZ0I5SklHZ2dXa2kyOWljenZBMWFjYS1wd3pmTVFFOWJ0MFVLU3dtV1RnN0R6bFZhbEItSmRueW5EcndpRzVCX095QnpDZzRB?oc=5",
+   "title": "【速報】SVリーグ男子・フラーゴラッド鹿児島、3連敗 サントリーに1－3（南日本新聞）",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE4xZUl4S052SkpuSDZzel9oNU5UODllcU4wODdKY3ZUdkxHSFl6bnFkWWljang2a09WOWNlMEYyUG9Wd0w1UUtTVDhkbzhlVVFXQVY0Q2RoenhoY3J3R0xaV3ZYWHN1Ml9oaWFiVEhTb2dXUjRyTGNEYU9YT1ZkSWhFNHB2NTJDWE5IM0Z3?oc=5",
    "source": "Yahoo!ニュース",
    "lang": "ja",
    "time": "12/26 15:35",
@@ -370,19 +370,56 @@
     "가고시마",
     "산토리"
    ],
-   "title_kr": "【속보】SV리그 남자·가고시마, 3연패 산토리 에 1-3 (남일본 신문)"
+   "title_kr": "【속보】SV리그 남자·가고시마, 3연패 산토리 에 1-3(남일본 신문)"
   },
   {
-   "title": "【速報】SAGA久光スプリングス、東レアローズ滋賀に1－3で敗れる バレーボール・SVリーグ女子西地区",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BdXJZaUxybVpEU1NuMndmZnFhWHlsZTJwbFEwTjBkSks1V1poOGZhLXBlSWZvZ1dzVjg1TFo4cnFvcHhkTlNSZEtVU2Q4MlE1b0t1bE5B?oc=5",
-   "source": "佐賀新聞",
+   "title": "大阪Ｂが正月イベント「ブルフェス」を開催！ 1/2・3に縁日や限定フォトスポットが登場",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zQkhHTkJwbmthSDZvZ0xsVWQxSk9vQzZ6ZzBmRWVWRTMyWDdnekZuWi02bnkzSXZleWwxSFZEaVdnY0s2R1dEMHpEZl9vUGJvWllZ?oc=5",
+   "source": "バレーボールキング",
    "lang": "ja",
-   "time": "12/26 15:29",
-   "ts": 1798266540.0,
+   "time": "12/26 15:35",
+   "ts": 1798266900.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "오사카B가 정월 이벤트 「불페스」를 개최! 1/2・3에 연일이나 한정 포토 스폿이 등장"
+  },
+  {
+   "title": "大阪Bが正月イベント「ブルフェス」を開催！ 1/2・3に縁日や限定フォトスポットが登場（バレーボールキング）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Y3NuakJiWHdmVDZYOGhqRmlic3pWcGI4Zm9ydUNtR09YTkJVcXl1YV9ORE9FR0NJREJSTzNKTXV5bDN5TWgzQjRDNlFhTEhaeWVocF9EcUVmdDd4dV9fYU1OSFBLSDlGRm1hMmRDS054MXRrWEkxeE5Jb01tUVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/26 15:35",
+   "ts": 1798266900.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "오사카B가 정월 이벤트 「불페스」를 개최! 1/2・3에 연일이나 한정 포토 스폿이 등장"
+  },
+  {
+   "title": "【速報】SAGA久光スプリングス、東レアローズ滋賀に1－3で敗れる バレーボール・SVリーグ女子西地区（佐賀新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YdlpGOTN1SnFyQnE4X1B3WnZvN2lCYXRJYkhkYXFOXzBNV2RadDQ0OFM3RWkyVFllUzE2ck9sa1FxR1JhMzVCcl8xS3ZJWFVXM2VDX2VCWS1FLUVPMzZXclpyMGNnOEFVdjdSZUI5eTk1c1ZNbDkyQ3ZURjROU28?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/26 15:33",
+   "ts": 1798266799.0,
    "teams": [
     "도레이"
    ],
-   "title_kr": "【속보】SAGA 히사미츠 스프링스, 도레이 시가에 1-3으로 패하는 배구·SV리그 여자 니시 지구"
+   "title_kr": "【속보】SAGA 히사미츠 스프링스, 도레이 시가에 1-3으로 패하는 배구·SV리그 여자 니시 지구(사가 신문)"
+  },
+  {
+   "title": "SVリーグ男子・フラーゴラッド鹿児島、3連敗 サントリーに1－3",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aNS1hWVlPZjRDSVFER2hPQnZWXzBkNl9tbjV3aDNsVDNiN0hOZ2ZpV1BhQU9RZkNwMlRxaklLbFdXck1hMWMzT0FoNA?oc=5",
+   "source": "47NEWS",
+   "lang": "ja",
+   "time": "12/26 15:21",
+   "ts": 1798266060.0,
+   "teams": [
+    "가고시마",
+    "산토리"
+   ],
+   "title_kr": "SV리그 남자·가고시마, 3연패 산토리 에 1-3"
   },
   {
    "title": "【速報】SVリーグ男子・フラーゴラッド鹿児島、3連敗 サントリーに1－3",
@@ -398,17 +435,16 @@
    "title_kr": "【속보】SV리그 남자·가고시마, 3연패 산토리 에 1-3"
   },
   {
-   "title": "SVリーグ男子・フラーゴラッド鹿児島、3連敗 サントリーに1－3",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aNS1hWVlPZjRDSVFER2hPQnZWXzBkNl9tbjV3aDNsVDNiN0hOZ2ZpV1BhQU9RZkNwMlRxaklLbFdXck1hMWMzT0FoNA?oc=5",
-   "source": "47NEWS",
+   "title": "サントリーとFat Witch New Yorkが限定アクスタが当たるキャンペーンを実施！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLRHVLcE1hazFXZ1F0SFBuRllYTk9oN0JQOTcySFJkUGN6d0F5Z3lCR0FFY19BYk1iZF9kTmdiV2RtWmtLRUIzNTdCTVd4bEUyZTA0?oc=5",
+   "source": "バレーボールキング",
    "lang": "ja",
-   "time": "12/26 15:21",
-   "ts": 1798266060.0,
+   "time": "12/26 15:15",
+   "ts": 1798265700.0,
    "teams": [
-    "가고시마",
     "산토리"
    ],
-   "title_kr": "SV리그 남자·가고시마, 3연패 산토리 에 1-3"
+   "title_kr": "산토리와 Fat Witch New York이 한정 액스터가 맞는 캠페인을 실시!"
   },
   {
    "title": "大阪ブルテオンが東京グレートベアーズに快勝 バレーボールSVリーグ [写真特集1/18]",
@@ -462,42 +498,6 @@
     "도레이"
    ],
    "title_kr": "보레아스가 신슈 마츠모토전, 예스타가 도레이전 26, 27일 SV리그"
-  },
-  {
-   "title": "1/16に開催される東京GBのホームゲームに総合格闘家の三浦孝太さんが出演！",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lWWRackFKbnFxaXIxQTBXX2s2YU14NTNaMm12bHVxMVVBeWtIbzlTY2pjNUp1QTJwazNxMXNZMDQ0VVFaZnJkbEI1NWlkTjFHLW13?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/25 18:00",
-   "ts": 1798189200.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "1/16에 개최되는 도쿄GB의 홈 게임에 종합 격투가 미우라 타카타 씨가 출연!"
-  },
-  {
-   "title": "バレー推し：転機は「初の挫折」大阪B甲斐優斗と永野コーチ、二人三脚の日々",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVWE1sOHZjcjdIS1lMTXRJM1RMaFRrc3hqZWtLWVJEVHlWSnJIU211LThud2dBd3NVRTdTU21NTzBqM3NJamZqM19TdG90S3p0NG5PelExa21zNVJleHNjb2NLbUxBQzBX?oc=5",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "time": "12/25 18:00",
-   "ts": 1798189200.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "배구추천 : 전기는 \"첫 좌절\"오사카B 가이 마사토와 나가노 코치, 두 사람 삼각대의 날들"
-  },
-  {
-   "title": "大阪ブルテオンが2月21日（日）に「GOOD NATURE STATION プレゼンツマッチ」を京都で開催！",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41YnA3Skt4WERDZTRrTGdBWUJqMlQ3b3o5UDctRUtHQTNlblRkckNRQkVsT2hNNm9wM0tPTDJuYlExeG1FMTRhNGZpcVJoa1FVNmFZ?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/25 14:00",
-   "ts": 1798174800.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "오사카B가 2월 21일 (일)에 \"GOOD NATURE STATION 선물 매치\"를 교토에서 개최!"
   }
  ]
 }
