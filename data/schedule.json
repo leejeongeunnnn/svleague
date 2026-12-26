@@ -3250,8 +3250,8 @@
    "home": "도쿄GB",
    "away": "오사카B",
    "venue": "아리아케 콜로세움",
-   "state": "live",
-   "status": "3세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 9,
    "url": "https://www.svleague.jp/match/detail/38064/",
    "sets": [
@@ -3265,11 +3265,11 @@
     ],
     [
      21,
-     23
+     25
     ]
    ],
    "sh": 0,
-   "sa": 2
+   "sa": 3
   },
   {
    "gid": "sv38066",
@@ -3280,8 +3280,8 @@
    "home": "마쓰모토",
    "away": "보레아스",
    "venue": "에어워터 아레나 마쓰모토",
-   "state": "live",
-   "status": "3세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 9,
    "url": "https://www.svleague.jp/match/detail/38066/",
    "sets": [
@@ -3294,11 +3294,19 @@
      25
     ],
     [
-     14,
+     26,
+     24
+    ],
+    [
+     27,
+     25
+    ],
+    [
+     15,
      12
     ]
    ],
-   "sh": 0,
+   "sh": 3,
    "sa": 2
   },
   {
@@ -3310,8 +3318,8 @@
    "home": "WD나고야",
    "away": "히로시마",
    "venue": "엔트리오",
-   "state": "live",
-   "status": "2세트 종료 · 3세트 준비",
+   "state": "final",
+   "status": "경기 종료",
    "round": 9,
    "url": "https://www.svleague.jp/match/detail/38070/",
    "sets": [
@@ -3322,10 +3330,22 @@
     [
      17,
      25
+    ],
+    [
+     25,
+     18
+    ],
+    [
+     19,
+     25
+    ],
+    [
+     14,
+     16
     ]
    ],
-   "sh": 1,
-   "sa": 1
+   "sh": 2,
+   "sa": 3
   },
   {
    "gid": "sv38074",
@@ -3336,8 +3356,8 @@
    "home": "사카이",
    "away": "스팅스아이치",
    "venue": "가나오카 공원 체육관",
-   "state": "live",
-   "status": "2세트 진행 중",
+   "state": "final",
+   "status": "경기 종료",
    "round": 9,
    "url": "https://www.svleague.jp/match/detail/38074/",
    "sets": [
@@ -3346,12 +3366,24 @@
      25
     ],
     [
-     2,
-     1
+     25,
+     22
+    ],
+    [
+     25,
+     27
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     16,
+     14
     ]
    ],
-   "sh": 0,
-   "sa": 1
+   "sh": 3,
+   "sa": 2
   },
   {
    "gid": "sv38067",
