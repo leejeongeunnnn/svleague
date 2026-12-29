@@ -1,40 +1,16 @@
 {
  "items": [
   {
-   "title": "WD名古屋が「ウルドENJOYゲームデー」を開催！ 男子高校生・大学生対象のバレーボール交流会",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YSjBlaWZrS0hPRG9saU15NTZCOEpDelFrbmJmOEVhOVEzczFpTkF3aVhlZEN6ak5WMlVWYTZ3YWxBLUJzMGd1RXk5UUJISG5kV293?oc=5",
-   "source": "バレーボールキング",
+   "title": "【PICK-UP PLAYS】第9節 GAME2 東京GB戦",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jR0g0S3ItZkZYOFcwemxobVF4RHNTQ1pXR3BzZ0VGSF8wV3VSMU1zcFdocEJvcFI1aldV?oc=5",
+   "source": "Howl.Link",
    "lang": "ja",
-   "time": "12/29 18:32",
-   "ts": 1798536723.0,
+   "time": "12/29 18:00",
+   "ts": 1798534835.0,
    "teams": [
-    "WD나고야"
+    "도쿄GB"
    ],
-   "title_kr": "WD 나고야가 「울드 ENJOY 게임 데이」를 개최! 남자 고교생·대학생 대상의 배구 교류회"
-  },
-  {
-   "title": "WD名古屋が「第3回ウルフドッグス名古屋U15練習会」を実施！ 小学4・5年生男子が対象",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01X1F6dkt5RkpveFZ6X0ZRdUpZRF8tTnpPaGhwRUdjSWFuZkZ5MUU3Y1lvOE5yR0VieFRnSzRXYU8tV2hEM2FmVHYwaFFpd2VuVEFR?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/29 18:30",
-   "ts": 1798536655.0,
-   "teams": [
-    "WD나고야"
-   ],
-   "title_kr": "WD나고야가 「제3회 WD나고야 U15 연습회」를 실시! 초등학교 4·5학년 남자가 대상"
-  },
-  {
-   "title": "北海道YSがホーム会場での託児サービスをトライアルで実施（バレーボールキング）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tS2JDcllubnAwTFhiS1Rta1BKeTVOb2JHN2tGZnNIUlRITWNuQmNaTllVYzdRS0lvS2hvVHNyVDdqVEhwOFhJWHpnYkVhdjIyd3R1a3FTbndObHJ5M05tUFowTC1NNnhDUFl0Tkk5ZzdiX1BwUl9keng1T1FyNk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/29 17:50",
-   "ts": 1798534200.0,
-   "teams": [
-    "홋카이도YS"
-   ],
-   "title_kr": "홋카이도YS가 홈 회장에서의 탁아 서비스를 트라이얼로 실시(배구 킹)"
+   "title_kr": "【PICK-UP PLAYS】제9절 GAME2 도쿄GB전"
   },
   {
    "title": "北海道YSがホーム会場での託児サービスをトライアルで実施",
@@ -47,6 +23,30 @@
     "홋카이도YS"
    ],
    "title_kr": "홋카이도YS가 홈 회장에서의 탁아 서비스를 트라이얼로 실시"
+  },
+  {
+   "title": "WD名古屋が「第3回ウルフドッグス名古屋U15練習会」を実施！ 小学4・5年生男子が対象",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01X1F6dkt5RkpveFZ6X0ZRdUpZRF8tTnpPaGhwRUdjSWFuZkZ5MUU3Y1lvOE5yR0VieFRnSzRXYU8tV2hEM2FmVHYwaFFpd2VuVEFR?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/29 16:30",
+   "ts": 1798529400.0,
+   "teams": [
+    "WD나고야"
+   ],
+   "title_kr": "WD나고야가 「제3회 WD나고야 U15 연습회」를 실시! 초등학교 4·5학년 남자가 대상"
+  },
+  {
+   "title": "WD名古屋が「ウルドENJOYゲームデー」を開催！ 男子高校生・大学生対象のバレーボール交流会",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YSjBlaWZrS0hPRG9saU15NTZCOEpDelFrbmJmOEVhOVEzczFpTkF3aVhlZEN6ak5WMlVWYTZ3YWxBLUJzMGd1RXk5UUJISG5kV293?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/29 16:20",
+   "ts": 1798528800.0,
+   "teams": [
+    "WD나고야"
+   ],
+   "title_kr": "WD 나고야가 「울드 ENJOY 게임 데이」를 개최! 남자 고교생·대학생 대상의 배구 교류회"
   },
   {
    "title": "大阪B、サントリー、松本TD、東レ静岡が2連勝で年内の試合を終える SV男子",
@@ -62,6 +62,30 @@
     "도레이"
    ],
    "title_kr": "오사카B, 산토리, 마츠모토, 도레이가 2연승으로 연내 경기를 마치는 SV남자"
+  },
+  {
+   "title": "サントリー・髙橋塁、京都のホテルで「1日サービスコーディネーター」に就任 2027年2月に宿泊者限定イベント",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pYXpqTmY4QXRjQnRQNFJDbHl1MWNmUUlSV0JKS0U1eHZnczIxYm1YaTFUOVU3ZEFwX2o0SGs4OEpwTTZsTXZDT18zbV9Qdw?oc=5",
+   "source": "バレーボールマガジン",
+   "lang": "ja",
+   "time": "12/29 11:46",
+   "ts": 1798512378.0,
+   "teams": [
+    "산토리"
+   ],
+   "title_kr": "산토리・다카하시 루이, 교토의 호텔에서 「1일 서비스 코디네이터」에 취임 2027년 2월에 숙박자 한정 이벤트"
+  },
+  {
+   "title": "サーブを変え、守り勝った連勝 トライデンツが見つけた“勝ち方”",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qeXBBX3czQ0lQU2hYMWVuY2NvMC1RMVhuVVR1WW16UklVODJNQkt2VjAydUd1ZXVmbmZ5T0lNcms0V2szNTk5aV9xNFZYVzlGMGc?oc=5",
+   "source": "信州スポーツキングダム",
+   "lang": "ja",
+   "time": "12/29 06:31",
+   "ts": 1798493466.0,
+   "teams": [
+    "마쓰모토"
+   ],
+   "title_kr": "서브를 바꾸어 지켜 이긴 연승 마츠모토가 찾아낸 “승리 방법”"
   },
   {
    "title": "ヴォレアスに大学生2人が入団 SVリーグ男子",
@@ -88,6 +112,18 @@
     "오사카B"
    ],
    "title_kr": "마츠모토가 보레아스의 쾌진격을 멈춘다. 오사카B는 반석의 힘으로 선두 그대로 연월. SV리그 남자 제9절의 결과"
+  },
+  {
+   "title": "トライデンツが０－２から逆転勝利 今年最後のホーム連戦でファン歓喜",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NcDQ2ZzhwUTBlN3pWRHZLckZvY0dtZWI1d2hUNG5lV1V0U0ZENUhLMlhDaEwtTG1uWEFGRXh5NWw4TnFPelhHTzV2X3IwdWNBMWFpSkJmUGxXcERDbkJPWGw4TzE?oc=5",
+   "source": "市民タイムス",
+   "lang": "ja",
+   "time": "12/28 18:48",
+   "ts": 1798451315.0,
+   "teams": [
+    "마쓰모토"
+   ],
+   "title_kr": "마츠모토가 0-2에서 역전 승리 올해 마지막 홈 연전에서 팬 환희"
   },
   {
    "title": "フラーゴラッド鹿児島 年内最後のアウェー戦 粘り強さ見せるも勝利に届かず（2026年12月28日掲載）｜KYT NEWS NNN",
@@ -188,8 +224,8 @@
   },
   {
    "title": "「球団代表」は元高校野球監督、バレー素人の社長が６年でトップリーグにたどり着くまで…フラーゴラッド鹿児島",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zT2hNRENoMmxHMUdRa2V1ZkhVWWVGYnhzenNadWE2bHIyYmdNNlVtSzE3UExGbnJIZ2hPZGxKSFhMd0YxZlpYWDJMTUNfSWxRTGNzY25SM3JzeTgtLTlR?oc=5",
-   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qN3JaSXUzanFCNVRaUFpnNWJkSUc0Z0s2Vk9VakFCd1NoTW9kRUcyM1NrNWlnMUVwSndZSFZZQm0zR3V0WUJkZ2dsOGstc09LZXhxRF85Vm5iQTJTS2hkeW54Q3E5aXBP?oc=5",
+   "source": "読売新聞",
    "lang": "ja",
    "time": "12/28 10:00",
    "ts": 1798419600.0,
@@ -222,110 +258,6 @@
     "산토리"
    ],
    "title_kr": "산토리 퇴단의 오야 마사키가 그 가슴을 고백… 목표로 하는 세터상이란?"
-  },
-  {
-   "title": "イエロースターズ、4連敗で11位に後退 バレーSVリーグ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZbFk1dC1GbWJXTXVvNVNBUWhYdW02T3U2S0VTd0lpcllxRWtNb0MycmdUNEF4aWNxRl9vT0JBU0g4aWJqdnNuMDFQVnZ4ZWROTndSR0ZLYkNZZEFINlJIc3BpXzV3c0dyLV9tNzlHanBGOEstbHF0RzRjTXPSAYIBQVVfeXFMUGNvRlU5bXNpX2M2cGJWWWRZXzJSMW1CLWVFdmhrekFnLURYOHNNRVdVdlVManlxaHFxbG1GZ3hRR1ZqTGQ3ajVQVWFmSkMwWVd4Z2ZXX3ViMWh2WWV2dHVkamJKcmtpUmZNcEZaeWNjN3lMbjVfazVZcDRKVHBJOFAtZw?oc=5",
-   "source": "ｄメニューニュース",
-   "lang": "ja",
-   "time": "12/27 23:06",
-   "ts": 1798380360.0,
-   "teams": [
-    "홋카이도YS"
-   ],
-   "title_kr": "홋카이도YS, 4연패로 11위로 후퇴 배구 SV리그"
-  },
-  {
-   "title": "広島サンダーズ、名古屋に敗れ連勝逃す 12月27日",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pdVpIbUtlR3VKVUMwck5JMm9zWG1hVlJrbG5wa0RuU0xYZXN3TjFpLUZxVlllTGRETEN2NzhxWGhsT1dLWTFXTlV3cW1xdEJJaHFTOVNURFNIUQ?oc=5",
-   "source": "中国新聞デジタル",
-   "lang": "ja",
-   "time": "12/27 22:08",
-   "ts": 1798376901.0,
-   "teams": [
-    "히로시마"
-   ],
-   "title_kr": "히로시마 , 나고야에 패해 연승 놓치다 12월 27일"
-  },
-  {
-   "title": "大阪Ｂが１５勝目 バレーボールＳＶリーグ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yNkkwT2pkc1RXN0lLUGVmeUpIRnZPSE9hRkdRNlpaTWlleVI5VEpRcldHZHFwSjJIQ0g2dUVsalVzanpQczV2T0JFYWFDTUtMT01ZLTNGMEtlWWN1aTEyR2hTVQ?oc=5",
-   "source": "中日新聞Web",
-   "lang": "ja",
-   "time": "12/27 21:18",
-   "ts": 1798373889.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "오사카B, 15승차 배구 SV리그"
-  },
-  {
-   "title": "【SV男子結果】松本TDがヴォレアスに連勝で10位浮上！ 日鉄堺BZとSTINGS愛知は1勝1敗【第9節】",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54RE5ack5FQ3pJaVBqeVpqaXZnaTE1SzhvX2s3UUFiak1Kd3A3RTByVGR3ZzdhbTEwMHU5elJSVUhtZWNhQllkUk9WM2NLWHUxYWdV?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/27 21:00",
-   "ts": 1798372822.0,
-   "teams": [
-    "마쓰모토",
-    "보레아스",
-    "사카이",
-    "스팅스아이치"
-   ],
-   "title_kr": "【SV 남자 결과】 마츠모토가 보레아스에게 연승으로 10위 부상! 사카이와 스팅스 아이치는 1승 1패 【제9절】"
-  },
-  {
-   "title": "日本製鉄堺ブレイザーズ vs. ジェイテクトSTINGS愛知(12/26) 男子 第9節【大同生命SVリーグ 2026-27】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aZVB1QkVPczFIZ0o2d0tEMGgzTEw1S09hMWlVaUI5SVNvRXZTU0RXeFFOczYzMlBMaXZNN3ZycklTQ0dlUmEweDNyYzZ0d0NaX0UxTVlJRnYtV1NydVZFTFVFbHU2V2QzeWVKeTdySlM1QQ?oc=5",
-   "source": "ABEMA",
-   "lang": "ja",
-   "time": "12/27 20:48",
-   "ts": 1798372122.0,
-   "teams": [
-    "사카이",
-    "스팅스아이치"
-   ],
-   "title_kr": "사카이 vs. 스팅스아이치 (12/26) 남자 제9절【다이도생명SV리그 2026-27】"
-  },
-  {
-   "title": "＜SAGA久光スプリングス＞東レアローズ滋賀に3ー1で勝利 年内最終戦を白星で飾り、西地区首位を堅持 バレーボール・SVリーグ女子",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yY1pXaVY2LTdvTEswV3JxZFMwaWlvWnkzOFdiTkMwMWlwLU1ISnNNaHh5N1kzcGNqUmFCSXZaVHlLaWRUdnYzMjdyRnNMZ1FhS2VUWGN3?oc=5",
-   "source": "佐賀新聞",
-   "lang": "ja",
-   "time": "12/27 20:45",
-   "ts": 1798371900.0,
-   "teams": [
-    "도레이"
-   ],
-   "title_kr": "<SAGA 히사미츠 스프링스> 도레이 시가에 3-1로 승리"
-  },
-  {
-   "title": "【写真・1枚目】【SV男子結果】松本TDがヴォレアスに連勝で10位浮上！ 日鉄堺BZとSTINGS愛知は1勝1敗【第9節】",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zMDlTWkJzdUc0MkxiMmNhUlhxWHdwVTdNa0pmYzhOdnVTZnh5UTFGWW5IbVFDemFYVEJac1FsVmowOVZDOG1EZlFGQ29BR2NOaTdCNjZ3OUhjUQ?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/27 20:43",
-   "ts": 1798371830.0,
-   "teams": [
-    "마쓰모토",
-    "보레아스",
-    "사카이",
-    "스팅스아이치"
-   ],
-   "title_kr": "【사진·1장째】【SV남자 결과】마츠모토가 보레아스에 연승으로 10위 부상! 사카이와 스팅스 아이치는 1승 1패 【제9절】"
-  },
-  {
-   "title": "東レアローズ静岡4連勝、北海道YSに完勝 年内最終戦で勝敗五分に SVリーグ",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VdzBwUUg0M0JDS0lLVTV4MzdtcF9OdWdGN0RXYk0zamg3ZTcteThrbGZhRGJ4cXVmRVFjQWFfXzBYUl9GSHBjZ3RSbUM2Zw?oc=5",
-   "source": "静岡新聞DIGITAL",
-   "lang": "ja",
-   "time": "12/27 20:03",
-   "ts": 1798369380.0,
-   "teams": [
-    "도레이",
-    "홋카이도YS"
-   ],
-   "title_kr": "도레이 4연승, 홋카이도YS에 완승 연내 최종전에서 승패 5분에 SV리그"
   }
  ]
 }
