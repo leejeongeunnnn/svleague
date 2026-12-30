@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "title": "F鹿児島が新春イベントを開催！ 書き初めカードプレゼントや鏡開きも実施",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YN2d3LW40QTBwZU55dV9vUTRsSUhETllCU3k2elZUcGpXZFNGblpfOXhVTGxTTkVxXzFVcGhSY1FzbTg5TmFLc3QxUm84NnpvVTBFWjFyTjNlUVVyU3VN?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "time": "12/30 19:05",
+   "ts": 1798625133.0,
+   "teams": [
+    "가고시마"
+   ],
+   "title_kr": "가고시마가 신춘 이벤트를 개최!"
+  },
+  {
+   "title": "F鹿児島が新春イベントを開催！ 書き初めカードプレゼントや鏡開きも実施（バレーボールキング）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NRHdMSU9QaG1RYVZFS2F2dUdrdElyd3NkdUdSTUIzS2RxM09oSHdybVdWMkl4ZjlXTnFvMXF1UHNaTnRwQjZHY3Zab3RqR0hrVTBpTHEtVWd2VWp4SE1qSGNGdC16YlRucV9VUFN1eDMtd3NQUDFoWHFua3pmRGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/30 13:50",
+   "ts": 1798606200.0,
+   "teams": [
+    "가고시마"
+   ],
+   "title_kr": "가고시마가 신춘 이벤트를 개최! 첫 카드 선물이나 거울 열림도 실시(배구 킹)"
+  },
+  {
+   "title": "推しバレ！2026推し納めスペシャル～ヴォレアス北海道",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42QmRQV0Vpb2ZpOGo4Z3JOdW9iUDdOcTRNZU1tRFNydi1tMzF4TlZNQVVpdTU5TUlnT0FzelctOGM0X2RqUE1XY3ppWQ?oc=5",
+   "source": "TVer",
+   "lang": "ja",
+   "time": "12/30 12:00",
+   "ts": 1798599621.0,
+   "teams": [
+    "보레아스"
+   ],
+   "title_kr": "추격 발레! 2026 추억 납치 스페셜 ~ 보레 아스"
+  },
+  {
+   "title": "【ブルテ好き専用】年越し もりもりブルテオン",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGRS1LUUZuTUJvVXE1Q3VxdC1uUG1DaG02N0hkZ25iZXEwY0dlUXhKR2NPZV9mVmpRbW5B?oc=5",
+   "source": "Howl.Link",
+   "lang": "ja",
+   "time": "12/30 12:00",
+   "ts": 1798599609.0,
+   "teams": [
+    "오사카B"
+   ],
+   "title_kr": "【브루테 좋아 전용】연월 모리모리 오사카B"
+  },
+  {
    "title": "フォト・大宅真樹 日本製鉄堺ブレイザーズ 天皇杯ファイナルラウンド",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaWVXWmJGVDVvajVvMVdIYXZEa2J2NTVTMkJSN0VNenY5THJDd1dNSExXOHdjXzBXc3ZQdVhSRzg2R2t0UXNYc0tfQVUtdw?oc=5",
    "source": "バレーボールマガジン",
@@ -9,7 +57,8 @@
    "ts": 1798586390.0,
    "teams": [
     "사카이"
-   ]
+   ],
+   "title_kr": "포토・오야 마사키 사카이 천황배 파이널 라운드"
   },
   {
    "title": "(2026/12/29) ～大同生命SVリーグ情報番組～【まるっとバレーボール】",
@@ -18,7 +67,8 @@
    "lang": "ja",
    "time": "12/30 07:41",
    "ts": 1798584062.0,
-   "teams": []
+   "teams": [],
+   "title_kr": "(2026/12/29) ~다이도생명 SV리그 정보 프로그램~[마루토 배구]"
   },
   {
    "title": "【PICK-UP PLAYS】第9節 GAME2 東京GB戦",
@@ -132,105 +182,6 @@
     "오사카B"
    ],
    "title_kr": "마츠모토가 보레아스의 쾌진격을 멈춘다. 오사카B는 반석의 힘으로 선두 그대로 연월. SV리그 남자 제9절의 결과"
-  },
-  {
-   "title": "トライデンツが０－２から逆転勝利 今年最後のホーム連戦でファン歓喜",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NcDQ2ZzhwUTBlN3pWRHZLckZvY0dtZWI1d2hUNG5lV1V0U0ZENUhLMlhDaEwtTG1uWEFGRXh5NWw4TnFPelhHTzV2X3IwdWNBMWFpSkJmUGxXcERDbkJPWGw4TzE?oc=5",
-   "source": "市民タイムス",
-   "lang": "ja",
-   "time": "12/28 18:48",
-   "ts": 1798451315.0,
-   "teams": [
-    "마쓰모토"
-   ],
-   "title_kr": "마츠모토가 0-2에서 역전 승리 올해 마지막 홈 연전에서 팬 환희"
-  },
-  {
-   "title": "フラーゴラッド鹿児島 年内最後のアウェー戦 粘り強さ見せるも勝利に届かず（2026年12月28日掲載）｜KYT NEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEZ5bWJDY1IyX3BHVldSZlJ4QnZxR2hjR2NSUkI0QTBLbE1CaGRsb2szM2RWUDNsUUxLZHhuU3Jjck95SVhZX0ZMbFB3Rk1jOFoxbVdSY3h2YldGTkhaM3AyWVpnaXZtMXV0NjhJeG9mbXowMUQ0SWxCdTMxNVMwMVFHcmdORGM?oc=5",
-   "source": "日テレNEWS NNN",
-   "lang": "ja",
-   "time": "12/28 17:27",
-   "ts": 1798446422.0,
-   "teams": [
-    "가고시마"
-   ],
-   "title_kr": "가고시마 연내 마지막 어웨이전 끈기 보이는 것도 승리에 도착하지 않고"
-  },
-  {
-   "title": "バレー高橋塁選手が同性愛者公表 サントリー所属、「自分でいい」",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55TzR1eE5XcU5IRDRuTVU5Ui1JN0VYS1hfaDQybzZmanhsdV82WTFyNVdnNGg3aVZ6VUNMLUkwV1N0dndNazVlaWxKNHlkSFM4dGc?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "time": "12/28 17:18",
-   "ts": 1798445890.0,
-   "teams": [
-    "산토리"
-   ],
-   "title_kr": "배구 타카하시 루 선수가 동성애자 공표 산토리 소속, 「스스로 좋다」"
-  },
-  {
-   "title": "SVリーグ男子　松本TDが逆転勝利で連敗をストップ　広島THも接戦を制して連敗脱出",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kMzhpWDRWZjdxUk5CQ1JGbFgxUU9tdDdrdUJpYUJqT2puV2JZYXJFY2g5VHRyUUdfZ2l0Y3IxRElJcmpoQk10SFY0M0JKTnhiZlNv0gFbQVVfeXFMTVJEXzBXSV9malVnQUpxLTJWcDd5SEFRYlc2eUlaZWtnbS1RQVNYc3E5TkV0MFdORzR6Mlp3anlTY1NaQzFLQ2xBQWNhNThZSFZreHhfOU5ZcUtLTQ?oc=5",
-   "source": "月バレ.com",
-   "lang": "ja",
-   "time": "12/28 15:17",
-   "ts": 1798438673.0,
-   "teams": [
-    "마쓰모토",
-    "히로시마"
-   ],
-   "title_kr": "SV리그 남자 마츠모토가 역전 승리로 연패를 정지 히로시마"
-  },
-  {
-   "title": "【SVリーグ男子】 松本TDが逆転勝利で連敗をストップ 広島THも接戦を制して連敗脱出 (月刊バレーボール)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPck5VVXlNUDVUcjZVVURuSVliemREYWVlamt3U1I3eHlBcm9PUlZnazhJSnl5cm5SQ0tmbk9kVEUwaVFMd1g0VE9ON3ZxbThNM2p4RlJ5cjhSUVQ4M0x0STV1NWdWd3AtcDBnVWNlRlBic1BRQlNaZTlMS29DNkwyRFZWNnB6UzRUdzB4RU9R?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/28 14:57",
-   "ts": 1798437479.0,
-   "teams": [
-    "마쓰모토",
-    "히로시마"
-   ],
-   "title_kr": "【SV리그 남자】 마츠모토가 역전 승리로 연패를 스톱 히로시마도 접전을 억제해 연패 탈출"
-  },
-  {
-   "title": "現・東京GB所属クレクの来季移籍先が決定！ 2027年からはポーランドのグダニスクへ",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBRnJsclpiZVFqY2JxRjlCd2tWNV9QUWNkRHZEbk1tb2VNTEVTNUpWNHpFa1FzdHMxVG4wQm1lR1BZS00wTnQwSzdBV3hmcEx2aE1B?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/28 13:12",
-   "ts": 1798431151.0,
-   "teams": [
-    "도쿄GB"
-   ],
-   "title_kr": "현·도쿄GB 소속 크렉의 내계 이적처가 결정! 2027년부터는 폴란드의 그단스크에"
-  },
-  {
-   "title": "リオレーナブルーが岐阜のまちを駆ける 岐阜バスがSVリーグ・岐阜のラッピングバス運行",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeXZSNk5FamdSdThUZmZCUDJjbnB4TnJkRzdQSDdubEZiX2x0WGVTMUl3RDVKcWVILTBsZ09FRGUweG5QVVNGdjZRWm9zbURLbnRUcg?oc=5",
-   "source": "中日新聞Web",
-   "lang": "ja",
-   "time": "12/28 13:04",
-   "ts": 1798430658.0,
-   "teams": [],
-   "title_kr": "리오레나 블루가 기후의 거리를 달린다 기후 버스가 SV리그·기후의 랩핑 버스 운행"
-  },
-  {
-   "title": "【バレー】大阪B、サントリー、松本TD、東レ静岡が2連勝で年内の試合を終える SV男子（バレーボールマガジン）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSDllTk1naGp3Ql8tUzVTUE9EODBWS3RsTkxKV2ZlbUdTN0x0V0tXYUxDQmg0Q1YzMWMyU3hDZUs5WTlXUG5JYVZyNlpERnhJOTlvR0ZsejJpb1lrZnlJUElpSXE1YmR4cmFUZ3Y2Smk4TWpsWmozMVFJRTRnblNGSXU0M0hYUUhP?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "time": "12/28 12:15",
-   "ts": 1798427743.0,
-   "teams": [
-    "오사카B",
-    "산토리",
-    "마쓰모토",
-    "도레이"
-   ],
-   "title_kr": "【배구】오사카B, 산토리, 마츠모토, 도레이가 2연승으로 연내 경기를 마치는 SV남자(배구 매거진)"
   }
  ]
 }
