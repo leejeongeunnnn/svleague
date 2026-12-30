@@ -1,12 +1,34 @@
 {
  "items": [
   {
-   "title": "F鹿児島が新春イベントを開催！ 書き初めカードプレゼントや鏡開きも実施",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YN2d3LW40QTBwZU55dV9vUTRsSUhETllCU3k2elZUcGpXZFNGblpfOXhVTGxTTkVxXzFVcGhSY1FzbTg5TmFLc3QxUm84NnpvVTBFWjFyTjNlUVVyU3VN?oc=5",
-   "source": "ライブドアニュース",
+   "title": "攻守で進化を続ける大阪ブルテオンの甲斐優斗、年男の2027年はさらなる飛躍を",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qVkU2Qk1SNDhxbEdjd3RFbU9ZV3k2b1hyazZmbXExa29mbXdhVk1henc2cDI5SElVM19obUt5VWx0TjZBMmlmbnBLeldZQWloUTRPWHR5NWtmSUM5Nm13R3JnVEh5dFhtdVQ1NDJ3?oc=5",
+   "source": "J SPORTSコラム＆ニュース",
    "lang": "ja",
-   "time": "12/30 19:05",
-   "ts": 1798625133.0,
+   "time": "12/30 21:01",
+   "ts": 1798632085.0,
+   "teams": [
+    "오사카B"
+   ]
+  },
+  {
+   "title": "攻守で進化を続ける大阪ブルテオンの甲斐優斗、年男の2027年はさらなる飛躍を（J SPORTS）",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjNUWUVMeVpWTzRVVW9RMlNraldHbFdnRkRoQXF3UERMdUtDV2JjbnlXYXROSF9rc2FTZzNqcWZ4UHF5RUlrb2laanNoOTltdU53d1UtY01kT1E4bUgybXozdUhESFBReXlRTFkyb0R6Wm9zbkVJV1NXa2JTd0F0cUFYUWZCcFhS?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "time": "12/30 21:01",
+   "ts": 1798632085.0,
+   "teams": [
+    "오사카B"
+   ]
+  },
+  {
+   "title": "F鹿児島が新春イベントを開催！ 書き初めカードプレゼントや鏡開きも実施",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WU3hmWXZZcVRFbllqVEFhenpPU19qby1YR0xQd3JEUEJOUDU5Vk93bE52R185NDBKNGd4RDQ4RlEtTFByWFJxdWRhd0l5cDVSQzRr?oc=5",
+   "source": "バレーボールキング",
+   "lang": "ja",
+   "time": "12/30 13:50",
+   "ts": 1798606200.0,
    "teams": [
     "가고시마"
    ],
@@ -37,18 +59,6 @@
    "title_kr": "추격 발레! 2026 추억 납치 스페셜 ~ 보레 아스"
   },
   {
-   "title": "【ブルテ好き専用】年越し もりもりブルテオン",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGRS1LUUZuTUJvVXE1Q3VxdC1uUG1DaG02N0hkZ25iZXEwY0dlUXhKR2NPZV9mVmpRbW5B?oc=5",
-   "source": "Howl.Link",
-   "lang": "ja",
-   "time": "12/30 12:00",
-   "ts": 1798599609.0,
-   "teams": [
-    "오사카B"
-   ],
-   "title_kr": "【브루테 좋아 전용】연월 모리모리 오사카B"
-  },
-  {
    "title": "フォト・大宅真樹 日本製鉄堺ブレイザーズ 天皇杯ファイナルラウンド",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaWVXWmJGVDVvajVvMVdIYXZEa2J2NTVTMkJSN0VNenY5THJDd1dNSExXOHdjXzBXc3ZQdVhSRzg2R2t0UXNYc0tfQVUtdw?oc=5",
    "source": "バレーボールマガジン",
@@ -69,6 +79,18 @@
    "ts": 1798584062.0,
    "teams": [],
    "title_kr": "(2026/12/29) ~다이도생명 SV리그 정보 프로그램~[마루토 배구]"
+  },
+  {
+   "title": "WD名古屋が「ウルドENJOYゲームデー」を開催！ 男子高校生・大学生対象のバレーボール交流会",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZDljNG0zbmxXM294a2o1Y1VnM0Z2bnVuUGU1WDlSZlF3MGZ2cG1CRjBuSGlEdU1tcmIyUFJCQ1B1M1ZVZjFoQzZicjc2NDdYbnhpYnBobUdramxxUkdZ?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "lang": "ja",
+   "time": "12/29 18:36",
+   "ts": 1798536975.0,
+   "teams": [
+    "WD나고야"
+   ],
+   "title_kr": "WD 나고야가 「울드 ENJOY 게임 데이」를 개최! 남자 고교생·대학생 대상의 배구 교류회"
   },
   {
    "title": "【PICK-UP PLAYS】第9節 GAME2 東京GB戦",
@@ -105,18 +127,6 @@
     "WD나고야"
    ],
    "title_kr": "WD나고야가 「제3회 WD나고야 U15 연습회」를 실시! 초등학교 4·5학년 남자가 대상"
-  },
-  {
-   "title": "WD名古屋が「ウルドENJOYゲームデー」を開催！ 男子高校生・大学生対象のバレーボール交流会",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YSjBlaWZrS0hPRG9saU15NTZCOEpDelFrbmJmOEVhOVEzczFpTkF3aVhlZEN6ak5WMlVWYTZ3YWxBLUJzMGd1RXk5UUJISG5kV293?oc=5",
-   "source": "バレーボールキング",
-   "lang": "ja",
-   "time": "12/29 16:20",
-   "ts": 1798528800.0,
-   "teams": [
-    "WD나고야"
-   ],
-   "title_kr": "WD 나고야가 「울드 ENJOY 게임 데이」를 개최! 남자 고교생·대학생 대상의 배구 교류회"
   },
   {
    "title": "大阪B、サントリー、松本TD、東レ静岡が2連勝で年内の試合を終える SV男子",
@@ -168,20 +178,6 @@
     "보레아스"
    ],
    "title_kr": "보레아스 에 대학생 2명이 입단 SV리그 남자"
-  },
-  {
-   "title": "松本TDがヴォレアスの快進撃を止める。大阪Ｂは盤石の強さで首位のまま年越し。SVリーグ 男子第9節の結果",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWNmJnVVZLbnE1RkYtNGNZR1E3UzJURWZsOWhiRUo3X3ZxaHAzUDU4dzVlalZKVHpGTzY3MkJia3ViYklZZHRWdV9CdWYwRTRNenNSZjlJakVzLTRqZE0tckpRblQwNmloQ3pDSzVR?oc=5",
-   "source": "J SPORTSコラム＆ニュース",
-   "lang": "ja",
-   "time": "12/28 22:02",
-   "ts": 1798462973.0,
-   "teams": [
-    "마쓰모토",
-    "보레아스",
-    "오사카B"
-   ],
-   "title_kr": "마츠모토가 보레아스의 쾌진격을 멈춘다. 오사카B는 반석의 힘으로 선두 그대로 연월. SV리그 남자 제9절의 결과"
   }
  ]
 }
