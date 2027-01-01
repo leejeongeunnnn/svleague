@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "title": "ＳＶリーグ男子・フラーゴラッド鹿児島、２、３日東京GB戦 今年ホーム初戦、白星期待",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sczB3OTFjQVo5eXp5N29RZkFIZmR0MzFNQ3VZTVBKYWRBNGNaM1lmV2JwckRoaFlwdkllcXQ2NEVLWXM3dU1Hd1dlTlktNUxHeWFQMTZfZDlXWlFzdk5WWA?oc=5",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "time": "01/01 06:00",
+   "ts": 1798750800.0,
+   "teams": [
+    "가고시마",
+    "도쿄GB"
+   ],
+   "title_kr": "SV리그 남자·가고시마, 2, 3일 도쿄GB전 올해 홈 초전, 백성 기대"
+  },
+  {
+   "title": "北海道が生んだ守護神 新年の決意、郷里への思いは… SVリーグ男子リベロ3人衆",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hNVVuMjZkUjRaQ0h1UWk0N0hyek5UaXc4TWNfOWo2V0JONTg3R3FTN3RoMXN0WnFnSngxVUV4LVVpdVpPcEVBR3dPWXJqczFxZGozLTBOWVBLUQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "lang": "ja",
+   "time": "01/01 05:00",
+   "ts": 1798747200.0,
+   "teams": [],
+   "title_kr": "홋카이도가 낳은 수호신 신년의 결의, 향리에의 생각은... SV리그 남자 리베로 3인중"
+  },
+  {
    "title": "6連勝で年を越す首位・大阪Ｂ。宮浦健人が先発復帰したWD名古屋は松本TDと対戦。SVリーグ 男子第10節のみどころ",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JSjlNemxGaEUxUUdvVU1oaUFiVTBfbWd4eWE3V21ldFNNdGw5dXdoUHNZeEJBZDlRNzU5a21fWk1ZMUpueVRnUFpONUhMOGM1RjhGRXhFSTRtVzduN1lsdVBMZFJvTlU3QTd3b3JR?oc=5",
    "source": "J SPORTSコラム＆ニュース",
@@ -101,7 +124,7 @@
   },
   {
    "title": "攻守で進化を続ける大阪ブルテオンの甲斐優斗、年男の2027年はさらなる飛躍を（J SPORTS）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjNUWUVMeVpWTzRVVW9RMlNraldHbFdnRkRoQXF3UERMdUtDV2JjbnlXYXROSF9rc2FTZzNqcWZ4UHF5RUlrb2laanNoOTltdU53d1UtY01kT1E4bUgybXozdUhESFBReXlRTFkyb0R6Wm9zbkVJV1NXa2JTd0F0cUFYUWZCcFhS?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2R2ZHgtYmtvTXNFYXFrMXZYU3lHVm1LRFY1bDUtTHFXZmp4UnV5U1pOakJQYXF0NjZ3cTgxbTVlNjlmYURuV08tSnhyR2tZQjZ4dEhaNldUVVMtbk1rY3RIRDNHa3RBakszWlNiTmRJa042MGExdWJIM09QYTREQ1BUV2ttRHB0?oc=5",
    "source": "Yahoo!ニュース",
    "lang": "ja",
    "time": "12/30 21:01",
@@ -134,18 +157,6 @@
     "보레아스"
    ],
    "title_kr": "추격 발레! 2026 추억 납치 스페셜 ~ 보레 아스"
-  },
-  {
-   "title": "フォト・大宅真樹 日本製鉄堺ブレイザーズ 天皇杯ファイナルラウンド",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByaWVXWmJGVDVvajVvMVdIYXZEa2J2NTVTMkJSN0VNenY5THJDd1dNSExXOHdjXzBXc3ZQdVhSRzg2R2t0UXNYc0tfQVUtdw?oc=5",
-   "source": "バレーボールマガジン",
-   "lang": "ja",
-   "time": "12/30 08:19",
-   "ts": 1798586390.0,
-   "teams": [
-    "사카이"
-   ],
-   "title_kr": "포토・오야 마사키 사카이 천황배 파이널 라운드"
   }
  ]
 }
