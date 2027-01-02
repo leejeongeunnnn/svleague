@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-03",
+ "updated_at": "2027-01-03 02:11:10",
+ "games": [
+  {
+   "gid": "sv38083",
+   "date": "2027-01-03",
+   "time": "13:05",
+   "kind": "regular",
+   "series": "",
+   "home": "가고시마",
+   "away": "도쿄GB",
+   "venue": "F아레나 이치키쿠시키노",
+   "state": "scheduled",
+   "status": "",
+   "round": 10,
+   "url": "https://www.svleague.jp/match/detail/38083/",
+   "ticket": "https://ticket-v.jp/ticket/?id=38083"
+  },
+  {
+   "gid": "sv38081",
+   "date": "2027-01-03",
+   "time": "13:05",
+   "kind": "regular",
+   "series": "",
+   "home": "사카이",
+   "away": "보레아스",
+   "venue": "닛폰제철 사카이 체육관",
+   "state": "scheduled",
+   "status": "",
+   "round": 10,
+   "url": "https://www.svleague.jp/match/detail/38081/",
+   "ticket": "https://ticket-v.jp/ticket/?id=38081"
+  },
+  {
+   "gid": "sv38077",
+   "date": "2027-01-03",
+   "time": "14:05",
+   "kind": "regular",
+   "series": "",
+   "home": "도레이",
+   "away": "산토리",
+   "venue": "기타사토 아레나 후지",
+   "state": "scheduled",
+   "status": "",
+   "round": 10,
+   "url": "https://www.svleague.jp/match/detail/38077/",
+   "ticket": "https://ticket-v.jp/ticket/?id=38077"
+  },
+  {
+   "gid": "sv38084",
+   "date": "2027-01-03",
+   "time": "14:35",
+   "kind": "regular",
+   "series": "",
+   "home": "WD나고야",
+   "away": "마쓰모토",
+   "venue": "엔트리오",
+   "state": "scheduled",
+   "status": "",
+   "round": 10,
+   "url": "https://www.svleague.jp/match/detail/38084/",
+   "ticket": "https://ticket-v.jp/ticket/?id=38084"
+  },
+  {
+   "gid": "sv38079",
+   "date": "2027-01-03",
+   "time": "17:05",
+   "kind": "regular",
+   "series": "",
+   "home": "오사카B",
+   "away": "홋카이도YS",
+   "venue": "아스에 아레나 오사카",
+   "state": "scheduled",
+   "status": "",
+   "round": 10,
+   "url": "https://www.svleague.jp/match/detail/38079/",
+   "ticket": "https://ticket-v.jp/ticket/?id=38079"
+  }
+ ],
+ "relay": {}
+}
