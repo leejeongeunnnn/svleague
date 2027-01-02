@@ -3590,11 +3590,26 @@
    "home": "가고시마",
    "away": "도쿄GB",
    "venue": "F아레나 이치키쿠시키노",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 10,
    "url": "https://www.svleague.jp/match/detail/38082/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38082"
+   "sets": [
+    [
+     17,
+     25
+    ],
+    [
+     19,
+     25
+    ],
+    [
+     18,
+     25
+    ]
+   ],
+   "sh": 0,
+   "sa": 3
   },
   {
    "gid": "sv38076",
@@ -3605,11 +3620,34 @@
    "home": "도레이",
    "away": "산토리",
    "venue": "기타사토 아레나 후지",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 10,
    "url": "https://www.svleague.jp/match/detail/38076/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38076"
+   "sets": [
+    [
+     20,
+     25
+    ],
+    [
+     27,
+     29
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     15,
+     12
+    ]
+   ],
+   "sh": 3,
+   "sa": 2
   },
   {
    "gid": "sv38080",
@@ -3620,11 +3658,34 @@
    "home": "사카이",
    "away": "보레아스",
    "venue": "닛폰제철 사카이 체육관",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 10,
    "url": "https://www.svleague.jp/match/detail/38080/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38080"
+   "sets": [
+    [
+     31,
+     33
+    ],
+    [
+     25,
+     21
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     13,
+     15
+    ]
+   ],
+   "sh": 2,
+   "sa": 3
   },
   {
    "gid": "sv38078",
@@ -3635,11 +3696,26 @@
    "home": "오사카B",
    "away": "홋카이도YS",
    "venue": "아스에 아레나 오사카",
-   "state": "scheduled",
-   "status": "",
+   "state": "final",
+   "status": "경기 종료",
    "round": 10,
    "url": "https://www.svleague.jp/match/detail/38078/",
-   "ticket": "https://ticket-v.jp/ticket/?id=38078"
+   "sets": [
+    [
+     25,
+     17
+    ],
+    [
+     35,
+     33
+    ],
+    [
+     25,
+     19
+    ]
+   ],
+   "sh": 3,
+   "sa": 0
   },
   {
    "gid": "sv38083",
